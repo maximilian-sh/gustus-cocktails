@@ -1,7 +1,8 @@
 {
     "id": "negroni",
     "name": "Negroni",
-    "instructions": "1. Fill a rocks glass with ice\n2. Add gin, Campari, and sweet vermouth\n3. Stir gently until well-chilled\n4. Garnish with an orange twist",
+    "tagline": "Equal parts gin, bitter and sweet, best before dinner",
+    "instructions": "1. Fill a tumbler with ice\n2. Add gin, Campari, and sweet vermouth\n3. Stir until well chilled\n4. Garnish with an orange twist",
     "ingredients": {
         "gin": "Gin",
         "campari": "Campari",

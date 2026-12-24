@@ -29,6 +29,7 @@
         }
     ],
     "glassType": "tumbler",
+    "method": "shaken",
     "tags": {
         "flavorTags": ["sweet", "fruity"],
         "spiritTags": ["rum"]

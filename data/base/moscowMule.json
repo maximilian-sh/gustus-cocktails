@@ -19,6 +19,7 @@
         }
     ],
     "glassType": "mug",
+    "method": "built",
     "tags": {
         "flavorTags": ["sour", "spicy"],
         "spiritTags": ["vodka"]

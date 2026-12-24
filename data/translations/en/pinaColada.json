@@ -1,7 +1,8 @@
 {
     "id": "pinaColada",
     "name": "Piña Colada",
-    "instructions": "1. Add ice to a blender.\n2. Pour in white rum, coconut cream, and pineapple juice.\n3. Blend until smooth and frothy.\n4. Pour into a hurricane glass.\n5. Optionally garnish with a pineapple wedge and cherry.",
+    "tagline": "Puerto Rico's national drink, and in no hurry",
+    "instructions": "1. Add the ice to a blender\n2. Pour in white rum, coconut cream, and pineapple juice\n3. Blend until smooth and frothy\n4. Pour into a hurricane glass\n5. Garnish with a pineapple wedge and a cherry, if you like",
     "ingredients": {
         "whiteRum": "White Rum",
         "coconutCream": "Coconut Cream",

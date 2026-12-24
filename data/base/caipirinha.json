@@ -19,6 +19,7 @@
         }
     ],
     "glassType": "tumbler",
+    "method": "muddled",
     "tags": {
         "flavorTags": ["sour", "sweet"],
         "spiritTags": ["rum"]

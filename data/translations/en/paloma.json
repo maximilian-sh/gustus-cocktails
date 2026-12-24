@@ -1,7 +1,8 @@
 {
     "id": "paloma",
     "name": "Paloma",
-    "instructions": "1. Rim a highball glass with salt and fill with ice\n2. Add tequila and lime juice\n3. Top with grapefruit soda\n4. Stir gently and garnish with a lime wheel",
+    "tagline": "Mexico's everyday tequila drink, bitter with grapefruit",
+    "instructions": "1. Moisten the rim of a highball glass with lime, dip it in salt, and fill the glass with ice\n2. Add tequila and lime juice\n3. Top with grapefruit soda\n4. Stir gently and garnish with a lime wheel",
     "ingredients": {
         "tequila": "Tequila",
         "grapefruitSoda": "Grapefruit Soda",

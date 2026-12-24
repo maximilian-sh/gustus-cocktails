@@ -1,7 +1,8 @@
 {
     "id": "maiTai",
     "name": "Mai Tai",
-    "instructions": "1. Add white rum, dark rum, orange curaçao, orgeat syrup, and lime juice to a shaker with ice\n2. Shake well\n3. Pour into a tumbler filled with crushed ice\n4. Garnish with a mint sprig and a lime wheel",
+    "tagline": "Rum, lime and almond. The pineapple was never invited",
+    "instructions": "1. Add white rum, dark rum, orange curaçao, orgeat syrup, and lime juice to a shaker with ice\n2. Shake well\n3. Strain into a tumbler filled with crushed ice\n4. Garnish with a lime wheel and, if you like, a mint sprig",
     "ingredients": {
         "whiteRum": "White Rum",
         "darkRum": "Dark Rum",

@@ -1,7 +1,8 @@
 {
     "id": "cosmopolitan",
     "name": "Cosmopolitan",
-    "instructions": "1. Wodka, Triple Sec, Cranberrysaft und Limettensaft mit Eis in einen Shaker geben\n2. Gut schütteln\n3. In eine gekühlte Cocktailschale abseihen\n4. Mit einer Limettenscheibe oder Orangenzeste garnieren",
+    "tagline": "Rosa im Glas, herber als sein Ruf",
+    "instructions": "1. Wodka, Triple Sec, Cranberrysaft und Limettensaft mit Eis in einen Shaker geben\n2. Gut schütteln\n3. In eine gekühlte Cocktailschale abseihen\n4. Mit einer Limettenscheibe oder einer Orangenzeste garnieren",
     "ingredients": {
         "vodka": "Wodka",
         "tripleSec": "Triple Sec",

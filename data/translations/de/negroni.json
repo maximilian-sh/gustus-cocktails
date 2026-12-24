@@ -1,7 +1,8 @@
 {
     "id": "negroni",
     "name": "Negroni",
-    "instructions": "1. Rocks-Glas mit Eis füllen\n2. Gin, Campari und süßen Wermut hinzufügen\n3. Vorsichtig rühren bis gut gekühlt\n4. Mit Orangenzeste garnieren",
+    "tagline": "Zu gleichen Teilen stark, bitter und süß",
+    "instructions": "1. Einen Tumbler mit Eis füllen\n2. Gin, Campari und süßen Wermut hinzufügen\n3. Rühren, bis der Drink gut gekühlt ist\n4. Mit einer Orangenzeste garnieren",
     "ingredients": {
         "gin": "Gin",
         "campari": "Campari",

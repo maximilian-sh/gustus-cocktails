@@ -29,6 +29,7 @@
         }
     ],
     "glassType": "highball",
+    "method": "muddled",
     "tags": {
         "flavorTags": ["sour", "sweet"],
         "spiritTags": ["rum"]

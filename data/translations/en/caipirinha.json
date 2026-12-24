@@ -1,6 +1,7 @@
 {
     "id": "caipirinha",
     "name": "Caipirinha",
+    "tagline": "Brazil's national drink, rough with lime and sugar",
     "instructions": "1. Muddle lime wedges and sugar cubes in a tumbler\n2. Fill the glass with crushed ice\n3. Add cachaça and stir well\n4. Garnish with a lime wheel",
     "ingredients": {
         "cachaca": "Cachaça",

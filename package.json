@@ -1,13 +1,16 @@
 {
     "name": "gustus-cocktails",
-    "version": "1.0.0",
+    "version": "2.0.0",
+    "private": true,
     "description": "Cocktail database for the Gustus app",
     "scripts": {
-        "validate": "node scripts/validate.js",
+        "validate": "node scripts/validate.js && node scripts/build.js --check",
+        "build": "node scripts/build.js",
         "test": "npm run validate"
     },
     "dependencies": {
         "ajv": "^8.20.0",
-        "glob": "^13.0.6"
+        "glob": "^13.0.6",
+        "sharp": "^0.34.0"
     }
 }

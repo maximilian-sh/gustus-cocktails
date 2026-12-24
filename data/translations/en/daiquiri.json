@@ -1,8 +1,9 @@
 {
     "id": "daiquiri",
     "name": "Daiquiri",
+    "tagline": "Rum, lime, sugar, and nowhere to hide a mistake",
     "description": "A classic Cuban cocktail that perfectly balances rum, fresh lime juice, and simple syrup. Served straight up in a chilled cocktail coupe.",
-    "instructions": "1. Add all ingredients to a shaker with ice\n2. Shake vigorously until well-chilled\n3. Double strain into a chilled cocktail coupe\n4. No garnish is traditional, but a lime wheel is optional",
+    "instructions": "1. Add white rum, lime juice, and simple syrup to a shaker with ice\n2. Shake vigorously until well chilled\n3. Double strain into a chilled cocktail coupe\n4. Serve without a garnish, as is traditional, or add a lime wheel",
     "ingredients": {
         "whiteRum": "White Rum",
         "limeJuice": "Lime Juice",

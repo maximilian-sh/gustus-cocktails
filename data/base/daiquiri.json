@@ -19,6 +19,7 @@
         }
     ],
     "glassType": "cocktailCoupe",
+    "method": "shaken",
     "tags": {
         "flavorTags": ["sour", "sweet"],
         "spiritTags": ["rum"]

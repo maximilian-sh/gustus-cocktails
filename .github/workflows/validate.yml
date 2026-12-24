@@ -1,34 +1,45 @@
-name: Validate Cocktail Data
+name: Validate and publish
 
-on: [push, pull_request]
+on:
+    push:
+        branches: [main]
+    pull_request:
+    workflow_dispatch:
+
+permissions:
+    contents: read
+    pages: write
+    id-token: write
+
+concurrency:
+    group: pages
+    cancel-in-progress: false
 
 jobs:
     validate:
         runs-on: ubuntu-latest
         steps:
-            - uses: actions/checkout@v2
-
-            - name: Setup Node.js
-              uses: actions/setup-node@v2
+            - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
               with:
-                  node-version: "18"
+                  node-version: "22"
+                  cache: npm
+            - run: npm ci
+            - run: npm run validate
+            - if: github.event_name != 'pull_request'
+              run: npm run build
+            - if: github.event_name != 'pull_request'
+              uses: actions/upload-pages-artifact@v3
+              with:
+                  path: dist
 
-            - name: Install dependencies
-              run: npm install
-
-            - name: Validate JSON schemas
-              run: npm run validate
-
-            - name: Check file structure
-              run: |
-                  for base_file in data/base/*.json; do
-                    filename=$(basename "$base_file" .json)
-                    if [ ! -f "data/translations/en/$filename.json" ]; then
-                      echo "Missing English translation for $filename"
-                      exit 1
-                    fi
-                    if [ ! -f "data/translations/de/$filename.json" ]; then
-                      echo "Missing German translation for $filename"
-                      exit 1
-                    fi
-                  done
+    publish:
+        if: github.event_name != 'pull_request'
+        needs: validate
+        runs-on: ubuntu-latest
+        environment:
+            name: github-pages
+            url: ${{ steps.deployment.outputs.page_url }}
+        steps:
+            - id: deployment
+              uses: actions/deploy-pages@v4

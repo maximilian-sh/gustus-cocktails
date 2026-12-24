@@ -24,6 +24,7 @@
         }
     ],
     "glassType": "cocktailCoupe",
+    "method": "shaken",
     "tags": {
         "flavorTags": ["sour", "fruity"],
         "spiritTags": ["vodka"]

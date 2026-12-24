@@ -1,15 +1,10 @@
-# Dependencies (temporary for validation)
 node_modules/
-package.json
-package-lock.json
+dist/
 
 # IDE and OS
 .idea/
 .vscode/
 .DS_Store
 
-# Scripts (temporary for validation)
-scripts/
-
 # AI image generation tooling (prompts, batch scripts, API key) - local only
-image-generation/ 
+image-generation/

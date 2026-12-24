@@ -1,7 +1,8 @@
 {
     "id": "mojito",
     "name": "Mojito",
-    "instructions": "1. Gently muddle mint leaves with simple syrup in a shaker\n2. Add rum, lime juice, and ice\n3. Shake well and strain into a highball glass filled with ice\n4. Top with club soda\n5. Garnish with mint sprig and lime wheel",
+    "tagline": "Mint, lime and rum, the long way through a hot evening",
+    "instructions": "1. Gently muddle the mint leaves with the simple syrup and lime juice in a highball glass\n2. Add the rum and fill the glass with ice\n3. Top with club soda\n4. Stir gently from the bottom up\n5. Garnish with a mint sprig and a lime wheel",
     "ingredients": {
         "whiteRum": "White Rum",
         "limeJuice": "Fresh Lime Juice",

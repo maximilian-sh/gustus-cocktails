@@ -40,10 +40,12 @@
         {
             "name": "celeryStick",
             "amount": 1,
-            "unit": "piece"
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "highball",
+    "method": "stirred",
     "tags": {
         "flavorTags": ["spicy", "sour"],
         "spiritTags": ["vodka"]

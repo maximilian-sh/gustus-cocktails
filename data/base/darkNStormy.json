@@ -19,6 +19,7 @@
         }
     ],
     "glassType": "highball",
+    "method": "built",
     "tags": {
         "flavorTags": ["spicy", "sweet"],
         "spiritTags": ["rum"]

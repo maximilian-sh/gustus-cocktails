@@ -19,6 +19,7 @@
         }
     ],
     "glassType": "tumbler",
+    "method": "stirred",
     "tags": {
         "flavorTags": ["bitter"],
         "spiritTags": ["gin"]

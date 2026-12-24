@@ -20,10 +20,12 @@
         {
             "name": "salt",
             "amount": 1,
-            "unit": "pinch"
+            "unit": "pinch",
+            "optional": true
         }
     ],
     "glassType": "martini",
+    "method": "shaken",
     "tags": {
         "flavorTags": ["sour", "sweet"],
         "spiritTags": ["tequila"]

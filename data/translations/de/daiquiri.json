@@ -1,8 +1,9 @@
 {
     "id": "daiquiri",
     "name": "Daiquiri",
+    "tagline": "Drei Zutaten, eiskalt, und jeder Fehler fällt auf",
     "description": "Ein klassischer kubanischer Cocktail, der Rum, frischen Limettensaft und Zuckersirup perfekt ausbalanciert. Wird ohne Eis in einer gekühlten Cocktailschale serviert.",
-    "instructions": "1. Alle Zutaten in einen Shaker mit Eis geben\n2. Kräftig schütteln bis gut gekühlt\n3. Doppelt in eine gekühlte Cocktailschale abseihen\n4. Traditionell ohne Garnitur, optional mit einer Limettenscheibe",
+    "instructions": "1. Weißen Rum, Limettensaft und Zuckersirup mit Eis in einen Shaker geben\n2. Kräftig schütteln, bis der Drink gut gekühlt ist\n3. Doppelt in eine gekühlte Cocktailschale abseihen\n4. Traditionell ohne Garnitur servieren oder eine Limettenscheibe dazugeben",
     "ingredients": {
         "whiteRum": "Weißer Rum",
         "limeJuice": "Limettensaft",

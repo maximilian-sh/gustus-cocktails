@@ -12,6 +12,10 @@
             "type": "string",
             "description": "Translated name of the cocktail"
         },
+        "tagline": {
+            "type": "string",
+            "description": "One short line shown under the name, about 60 characters at most, no full stop at the end. Optional in this schema, but required by scripts/build.js"
+        },
         "instructions": {
             "type": "string",
             "description": "Translated step-by-step instructions"

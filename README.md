@@ -1,134 +1,156 @@
 # Gustus Cocktails Database
 
-This repository contains the cocktail database for the Gustus app, including recipes, translations, and images.
+The cocktail database behind the Gustus app: recipes, ingredients, stories and images, in English and German.
+
+Everything is hand-edited JSON and PNG files in `data/`. A build script checks those files and compiles them into the bundle the app downloads.
 
 ## Structure
 
 ```
-/data
-  /base/           # Base cocktail data (ingredients, measurements)
-    mojito.json
-    moscowMule.json
-    ...
-  /translations/   # Translations for cocktail names and instructions
-    /en/
-      mojito.json
-      moscowMule.json
-      ...
-    /de/
-      mojito.json
-      moscowMule.json
-      ...
-  /images/         # High-quality cocktail images
-    mojito.png
-    moscowMule.png
-    ...
-/schema/          # JSON schemas for validation
+data/
+  ingredients.json           Everything a person can own, and how recipes use it
+  base/
+    index.json               List of all cocktail IDs, in app order
+    <id>.json                Recipe: ingredients, amounts, glass, method, tags
+  translations/
+    en/<id>.json             Name, tagline, instructions, ingredient names
+    en/index.json            Cocktail names in one list
+    de/...                   The same in German
+  images/<id>.png            Cocktail images
+  stories/                   Short articles: index.json, en/, de/, images/
+schema/                      JSON schemas for the files above
+scripts/
+  validate.js                Checks files against the schemas
+  build.js                   Checks the content as a whole and builds dist/
+dist/                        Build output, not committed
 ```
 
-## Data Structure
+Older versions of the app read `data/base` and `data/translations` directly. Adding fields there is safe. Do not rename or remove existing fields, cocktail IDs or ingredient IDs.
 
-### Glass Types
+## Recipes: `data/base/<id>.json`
 
 ```json
 {
-    "glassTypes": ["highball", "tumbler", "martini", "cocktailCoupe", "hurricane", "mug", "wine"]
-}
-```
-
-### Tags
-
-```json
-{
-    "flavorTags": ["fruity", "sour", "bitter", "sweet", "spicy"],
-    "spiritTags": ["rum", "vodka", "gin", "tequila", "whiskey", "virgin"]
-}
-```
-
-## Available Cocktails
-
-The list of available cocktails can be found in:
-
--   `/data/base/index.json` - Master list of all cocktail IDs
--   `/data/translations/[lang]/index.json` - Translated cocktail names for each language
-
-## Adding a New Cocktail
-
-1. Create the base cocktail file in `/data/base/[cocktailId].json`
-2. Add translations in `/data/translations/[lang]/[cocktailId].json`
-3. Add a high-quality image (800x800 to 1500x1500 pixels) in `/data/images/[cocktailId].png`
-4. Run validation: `npm run validate`
-5. Submit a pull request
-
-### Naming Conventions
-
--   Use camelCase for all identifiers (cocktail IDs, ingredient names, etc.)
--   File names should match their IDs (e.g., `moscowMule.json`, `moscowMule.png`)
--   Tags and glass types are lowercase in camelCase format
--   No hyphens or underscores in any identifiers
-
-### Base Cocktail Format
-
-```json
-{
-    "id": "cocktailId",
-    "image": "cocktailId.png",
+    "id": "ginTonic",
+    "image": "ginTonic.png",
     "ingredients": [
-        {
-            "name": "ingredientName",
-            "amount": 60,
-            "unit": "ml"
-        }
+        { "name": "gin", "amount": 50, "unit": "ml" },
+        { "name": "tonicWater", "amount": 150, "unit": "ml" },
+        { "name": "limeWedge", "amount": 1, "unit": "piece", "optional": true }
     ],
     "glassType": "highball",
+    "method": "built",
     "tags": {
-        "flavorTags": ["sour", "sweet"],
-        "spiritTags": ["rum"]
+        "flavorTags": ["bitter", "sour"],
+        "spiritTags": ["gin"]
     }
 }
 ```
 
-### Translation Format
+| Field | Values |
+| --- | --- |
+| `ingredients[].name` | An ID from `data/ingredients.json` |
+| `ingredients[].unit` | `ml`, `cl`, `dash`, `leaves`, `whole`, `piece`, `pinch` |
+| `ingredients[].optional` | `true` for garnishes and anything else the drink can be made without. Leave it out otherwise |
+| `glassType` | `highball`, `tumbler`, `martini`, `cocktailCoupe`, `hurricane`, `mug`, `wine` |
+| `method` | `shaken`, `stirred`, `built`, `blended`, `muddled`. Must match the instructions |
+| `flavorTags` | `fruity`, `sour`, `bitter`, `sweet`, `spicy` |
+| `spiritTags` | `rum`, `vodka`, `gin`, `tequila`, `whiskey`, `virgin` |
+
+`optional` decides what the app says a person can make. Lime wedges muddled into a Caipirinha are essential; a lime wedge on the rim of a Gin & Tonic is optional.
+
+## Translations: `data/translations/<lang>/<id>.json`
 
 ```json
 {
-    "id": "cocktailId",
-    "name": "Cocktail Name",
-    "instructions": "Step-by-step instructions...",
+    "id": "ginTonic",
+    "name": "Gin & Tonic",
+    "tagline": "Made in a minute, bitter and cold to the last sip",
+    "instructions": "1. Fill a highball glass with ice\n2. Add gin\n3. Top with tonic water",
     "ingredients": {
-        "ingredientName": "Ingredient Name"
+        "gin": "Gin",
+        "tonicWater": "Tonic Water",
+        "limeWedge": "Lime Wedge"
     }
 }
 ```
 
-## Image Guidelines
+- `tagline` is one short line shown under the name: about 60 characters at most, no full stop at the end. Say something true and specific about the drink. Write the German fresh instead of translating the English.
+- `instructions` is one string of numbered steps separated by `\n`. English and German must have the same number of steps.
+- `ingredients` maps ingredient IDs to names. Older app versions read it, so keep it filled in.
 
--   Format: PNG with transparency
--   Style: Minimalistic aquarelle (watercolor) drawings
--   Background: Transparent (no background)
--   Resolution: 800x800 to 1500x1500 pixels
--   Colors: Soft, watercolor-like tones
--   Design: Clean, artistic representation of the cocktail with essential elements only
--   Consistency: Similar artistic style and scale across all cocktail illustrations
--   File naming: Use camelCase matching the cocktail ID (e.g., `moscowMule.png`)
+## Ingredients: `data/ingredients.json`
 
-## Development
+The file has two maps. An ID belongs in one of them, never both.
 
-```bash
-# Install dependencies
-npm install
+**`items`** are things a person owns and ticks off in the app's bar cabinet: a bottle of gin, limes, salt.
 
-# Run validation
-npm run validate
+```json
+"ryeWhiskey": { "category": "spirit", "name": { "en": "Rye whiskey", "de": "Rye Whiskey" }, "abv": 45, "alt": ["bourbonWhiskey"] }
 ```
 
-## Contributing
+| Field | Meaning |
+| --- | --- |
+| `category` | `spirit`, `liqueur`, `wine`, `bitters`, `mixer`, `juice`, `syrup`, `fresh`, `pantry` |
+| `name` | What you would write on a shopping list |
+| `abv` | Typical bottle strength in percent. Leave it out if there is no alcohol. The build uses it to estimate each drink's strength |
+| `staple` | `true` only for what every household has or can make in two minutes: ice, sugar, salt, black pepper, simple syrup. The app assumes these are there and never asks for them |
+| `pieceMl` | For fruit that recipes count in pieces: roughly how many ml of juice one piece gives. Only used for the strength estimate |
+| `alt` | Items a bartender would accept as a substitute. It works in one direction, so list the swap on both items if it goes both ways |
 
-1. Fork the repository
-2. Create a feature branch
-3. Add your cocktail(s)
-4. Run validation
-5. Submit a pull request
+**`ingredients`** are for recipes that use an item in a particular form. Lime juice and lime wedges both come from limes:
+
+```json
+"limeJuice": { "item": "lime", "name": { "en": "Fresh lime juice", "de": "Frischer Limettensaft" } }
+```
+
+Here `name` is how it reads in a recipe, next to an amount.
+
+## Adding a cocktail
+
+1. Pick an ID in camelCase, such as `moscowMule`. Use it for every file name.
+2. Create `data/base/<id>.json` and add the ID to `data/base/index.json`.
+3. Add any new ingredients to `data/ingredients.json`. Check first whether the item already exists.
+4. Create `data/translations/en/<id>.json` and `data/translations/de/<id>.json`, and add the name to `index.json` in both folders.
+5. Add the image as `data/images/<id>.png`.
+6. Run `npm run validate` and fix what it reports.
+7. Open a pull request.
+
+## Image guidelines
+
+- Photoreal render of the finished drink in its glass
+- Transparent background
+- PNG, portrait, 720×1321 pixels for new images (most existing files are cropped closer to the glass and vary in size)
+- Named after the cocktail ID, such as `moscowMule.png`
+
+The build makes the smaller WebP versions the app uses, so commit only the PNG.
+
+## Commands
+
+You need Node.js 22.
+
+```bash
+npm install         # once
+npm run validate    # check everything, write nothing
+npm run build       # check everything, then write dist/
+```
+
+`npm run validate` checks each file against its schema, then checks that the content fits together: every ingredient is known, both languages are complete, step counts match and images exist. Some fields, such as `method` and `tagline`, are optional in the schemas but required by this second check.
+
+## What gets published
+
+Every pull request is validated. Every push to `main` is validated, built and deployed to GitHub Pages under `/v2/`:
+
+```
+v2/manifest.json              Names the current catalog; the only file the app polls
+v2/catalog.<hash>.json        All recipes, ingredients and stories in both languages
+v2/img/<id>.<hash>.webp       Full-size image
+v2/img/<id>.<hash>.t.webp     Thumbnail
+```
+
+Every file except `manifest.json` has a hash of its content in its name. A changed file gets a new name and an unchanged one keeps its name, so the app only downloads what changed.
+
+The build also estimates each drink's strength from the amounts, the `abv` of the items and typical dilution for the `method`. If a value looks wrong, check those first. Ingredients counted in pieces add no volume to the estimate.
 
 ## License
 

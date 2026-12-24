@@ -24,6 +24,7 @@
         }
     ],
     "glassType": "martini",
+    "method": "shaken",
     "tags": {
         "flavorTags": ["bitter", "sweet"],
         "spiritTags": ["vodka"]

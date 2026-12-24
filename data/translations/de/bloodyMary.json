@@ -1,7 +1,8 @@
 {
     "id": "bloodyMary",
     "name": "Bloody Mary",
-    "instructions": "1. Wodka, Tomatensaft, Zitronensaft, Worcestersauce und Tabasco mit Eis in einen Shaker geben\n2. Mit Salz und schwarzem Pfeffer würzen\n3. Sanft zwischen zwei Shakern rollen oder gut umrühren\n4. In ein mit Eis gefülltes Highball-Glas abseihen\n5. Mit einem Selleriestängel garnieren",
+    "tagline": "Salzig, scharf und vor zwölf Uhr mittags am besten",
+    "instructions": "1. Wodka, Tomatensaft, Zitronensaft, Worcestersauce und Tabasco mit Eis in ein Rührglas geben\n2. Mit Salz und schwarzem Pfeffer würzen\n3. Sanft rühren, bis der Drink gut gekühlt ist\n4. In ein mit Eis gefülltes Highball-Glas abseihen\n5. Mit einem Selleriestängel garnieren",
     "ingredients": {
         "vodka": "Wodka",
         "tomatoJuice": "Tomatensaft",

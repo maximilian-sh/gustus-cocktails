@@ -32,6 +32,10 @@
                         "type": "string",
                         "enum": ["ml", "cl", "dash", "leaves", "whole", "piece", "pinch"],
                         "description": "Unit of measurement"
+                    },
+                    "optional": {
+                        "type": "boolean",
+                        "description": "True for garnishes and anything else the drink can be made without. Leave out otherwise"
                     }
                 }
             }
@@ -40,6 +44,11 @@
             "type": "string",
             "enum": ["highball", "tumbler", "martini", "cocktailCoupe", "hurricane", "mug", "wine"],
             "description": "Type of glass used for the cocktail"
+        },
+        "method": {
+            "type": "string",
+            "enum": ["shaken", "stirred", "built", "blended", "muddled"],
+            "description": "How the drink is made. Optional in this schema, but required by scripts/build.js, which also uses it to estimate dilution"
         },
         "tags": {
             "type": "object",

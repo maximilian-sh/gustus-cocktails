@@ -20,10 +20,12 @@
         {
             "name": "maraschinoCherry",
             "amount": 1,
-            "unit": "piece"
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "cocktailCoupe",
+    "method": "stirred",
     "tags": {
         "flavorTags": ["bitter", "sweet"],
         "spiritTags": ["whiskey"]

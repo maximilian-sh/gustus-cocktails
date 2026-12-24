@@ -20,10 +20,12 @@
         {
             "name": "salt",
             "amount": 1,
-            "unit": "pinch"
+            "unit": "pinch",
+            "optional": true
         }
     ],
     "glassType": "highball",
+    "method": "built",
     "tags": {
         "flavorTags": ["sour", "bitter"],
         "spiritTags": ["tequila"]

@@ -1,7 +1,8 @@
 {
     "id": "bloodyMary",
     "name": "Bloody Mary",
-    "instructions": "1. Add vodka, tomato juice, lemon juice, Worcestershire sauce, and Tabasco to a shaker with ice\n2. Season with salt and black pepper\n3. Roll gently between two shakers or stir well\n4. Strain into a highball glass filled with ice\n5. Garnish with a celery stick",
+    "tagline": "Savory, peppery, and at its best before noon",
+    "instructions": "1. Add vodka, tomato juice, lemon juice, Worcestershire sauce, and Tabasco to a mixing glass with ice\n2. Season with salt and black pepper\n3. Stir gently until well chilled\n4. Strain into a highball glass filled with ice\n5. Garnish with a celery stick",
     "ingredients": {
         "vodka": "Vodka",
         "tomatoJuice": "Tomato Juice",

@@ -1,6 +1,7 @@
 {
     "id": "darkNStormy",
     "name": "Dark 'n' Stormy",
+    "tagline": "Dunkler Rum und Ingwer, auf Bermuda zu Hause",
     "instructions": "1. Ein Highball-Glas mit Eis füllen\n2. Limettensaft und dunklen Rum hinzufügen\n3. Mit Ginger Beer auffüllen\n4. Sanft umrühren und mit einer Limettenspalte garnieren",
     "ingredients": {
         "darkRum": "Dunkler Rum",

@@ -15,10 +15,12 @@
         {
             "name": "limeWedge",
             "amount": 1,
-            "unit": "piece"
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "highball",
+    "method": "built",
     "tags": {
         "flavorTags": ["bitter", "sour"],
         "spiritTags": ["gin"]

@@ -1,7 +1,8 @@
 {
     "id": "mojito",
     "name": "Mojito",
-    "instructions": "1. Minzblätter vorsichtig mit Zuckersirup im Shaker muddeln\n2. Rum, Limettensaft und Eis hinzufügen\n3. Gut schütteln und in ein mit Eis gefülltes Highball-Glas abseihen\n4. Mit Sodawasser auffüllen\n5. Mit Minzzweig und Limettenscheibe garnieren",
+    "tagline": "Minze, Limette, Rum und ein Abend ohne Eile",
+    "instructions": "1. Minzblätter mit Zuckersirup und Limettensaft in einem Highball-Glas sanft andrücken\n2. Rum hinzufügen und das Glas mit Eis füllen\n3. Mit Sodawasser auffüllen\n4. Von unten nach oben sanft umrühren\n5. Mit einem Minzzweig und einer Limettenscheibe garnieren",
     "ingredients": {
         "whiteRum": "Weißer Rum",
         "limeJuice": "Frischer Limettensaft",

@@ -20,10 +20,12 @@
         {
             "name": "eggWhite",
             "amount": 1,
-            "unit": "whole"
+            "unit": "whole",
+            "optional": true
         }
     ],
     "glassType": "cocktailCoupe",
+    "method": "shaken",
     "tags": {
         "flavorTags": ["sour", "sweet"],
         "spiritTags": ["gin"]

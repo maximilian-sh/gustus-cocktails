@@ -1,7 +1,8 @@
 {
     "id": "hurricane",
     "name": "Hurricane",
-    "instructions": "1. Add white rum, dark rum, passion fruit syrup, orange juice, lime juice, and grenadine to a shaker with ice\n2. Shake well\n3. Pour into a hurricane glass filled with ice\n4. Garnish with an orange slice and a cherry",
+    "tagline": "New Orleans in a tall glass, sweeter than it is gentle",
+    "instructions": "1. Add white rum, dark rum, passion fruit syrup, orange juice, lime juice, and grenadine to a shaker with ice\n2. Shake well\n3. Strain into a hurricane glass filled with ice\n4. Garnish with an orange slice and, if you like, a cherry",
     "ingredients": {
         "whiteRum": "White Rum",
         "darkRum": "Dark Rum",

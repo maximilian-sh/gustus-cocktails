@@ -1,7 +1,8 @@
 {
     "id": "maiTai",
     "name": "Mai Tai",
-    "instructions": "1. Weißen Rum, dunklen Rum, Orangen-Curaçao, Orgeat-Sirup und Limettensaft mit Eis in einen Shaker geben\n2. Gut schütteln\n3. In ein mit Crushed Ice gefülltes Tumbler-Glas gießen\n4. Mit einem Minzzweig und einer Limettenscheibe garnieren",
+    "tagline": "Zwei Rums, Limette, Mandel. Ananas gehört nicht hinein",
+    "instructions": "1. Weißen Rum, dunklen Rum, Orangen-Curaçao, Orgeat-Sirup und Limettensaft mit Eis in einen Shaker geben\n2. Gut schütteln\n3. In einen mit Crushed Ice gefüllten Tumbler abseihen\n4. Mit einer Limettenscheibe und nach Belieben einem Minzzweig garnieren",
     "ingredients": {
         "whiteRum": "Weißer Rum",
         "darkRum": "Dunkler Rum",

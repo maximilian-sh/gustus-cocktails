@@ -24,6 +24,7 @@
         }
     ],
     "glassType": "hurricane",
+    "method": "blended",
     "tags": {
         "flavorTags": ["sweet", "fruity"],
         "spiritTags": ["rum"]
