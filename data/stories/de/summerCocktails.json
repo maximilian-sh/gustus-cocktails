@@ -1,8 +1,11 @@
 {
     "title": "Sommercocktails",
-    "content": "Wenn die Temperaturen steigen und der Sommer naht, gibt es nichts Besseres als einen erfrischenden Cocktail, um der Hitze zu trotzen. Von der tropischen Süße einer Piña Colada bis zur knackigen, minzigen Frische eines Mojito - bei Sommercocktails geht es darum, frische Zutaten mit hochwertigen Spirituosen zu kombinieren, um den perfekten Begleiter am Pool zu kreieren.\n\nEiner unserer Lieblingscocktails für den Sommer ist die Piña Colada, eine köstliche Mischung aus weißem Rum, Kokosnusscreme und Ananassaft. Dieser tropische Klassiker versetzt Sie mit seiner cremigen Textur und der perfekten Balance aus süßen und fruchtigen Noten direkt an einen karibischen Strand.\n\nFür diejenigen, die es etwas zitrischer mögen, bietet der Mojito eine perfekte Kombination aus weißem Rum, frischem Limettensaft, Minzblättern und einem Spritzer Sodawasser. Er ist leicht, erfrischend und lässt sich mit verschiedenen Fruchtvariationen endlos anpassen.",
+    "content": "Ein Sommerdrink muss drei Dinge können: kalt sein, lange halten und nach dem zweiten Schluck noch schmecken. Das klingt selbstverständlich und geht trotzdem oft schief, meistens am Eis.\n\nNimm mehr Eis, als du für nötig hältst. Ein volles Glas kühlt schneller und verwässert langsamer als ein halb volles, weil die Würfel sich gegenseitig kalt halten. Beim Mojito gehört das Eis erst ins Glas, wenn Minze, Limette und Sirup schon angedrückt sind. Die Minze drückst du nur an, du zerreibst sie nicht, sonst wird sie bitter.\n\nDie Piña Colada ist das Gegenteil: Sie will den Mixer, eine gute Kokoscreme und Ananassaft, der nach Ananas schmeckt. Sechs Eiswürfel reichen. Mehr macht sie dünn, weniger macht sie schwer.\n\nUnd die Limette presst du frisch. Das ist die eine Regel, bei der sich Abkürzen nie lohnt.",
     "image": "summerCocktails.jpeg",
     "author": "Maximilian Kallina",
     "date": "2025-01-01",
-    "linkedDrinks": ["mojito", "pinaColada"]
+    "linkedDrinks": [
+        "mojito",
+        "pinaColada"
+    ]
 }

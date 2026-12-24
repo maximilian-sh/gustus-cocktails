@@ -1,8 +1,11 @@
 {
-    "title": "Mocktail Ideas",
-    "content": "Who says you need alcohol to enjoy a sophisticated and delicious drink? Mocktails are the perfect way to enjoy the artistry of mixology without the spirits. These non-alcoholic beverages are crafted with the same attention to detail and flavor complexity as their alcoholic counterparts.\n\nOne of the keys to creating great mocktails is using fresh, high-quality ingredients. Fresh-squeezed juices, aromatic herbs, and premium mixers can elevate a simple drink into something extraordinary. Try combining fresh lime juice with mint leaves and ginger beer for a Virgin Moscow Mule, or blend coconut cream with pineapple juice for an alcohol-free Piña Colada.\n\nThe beauty of mocktails lies in their versatility and inclusivity. They're perfect for designated drivers, those who don't drink alcohol, or anyone looking to enjoy a refreshing, sophisticated beverage without the effects of spirits.",
+    "title": "Without Alcohol",
+    "content": "A good drink without alcohol is not a cocktail with something missing. It needs what every drink needs: acid, sweetness, and something that pushes back.\n\nIn a Moscow Mule that something was never the vodka, it is the ginger beer. Leave the vodka out, add a little more lime and use a ginger beer with real heat, and you have a drink that frosts the copper mug just the same. Vodka tastes of very little, so it is hardly missed here.\n\nIn a Piña Colada the coconut cream does the carrying. Without rum it gets sweeter, so balance it with a squeeze of lime. Blend it as usual, with little ice.\n\nWhat nearly always helps: freshly squeezed citrus, a mixer with character in place of lemonade, and the same glass as the original. Nobody who isn't drinking should feel seated at the children's table.",
     "image": "mocktailIdeas.jpeg",
     "author": "Maximilian Kallina",
     "date": "2025-01-02",
-    "linkedDrinks": ["moscowMule", "pinaColada"]
+    "linkedDrinks": [
+        "moscowMule",
+        "pinaColada"
+    ]
 }

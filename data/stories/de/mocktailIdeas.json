@@ -1,8 +1,11 @@
 {
-    "title": "Mocktail-Ideen",
-    "content": "Wer sagt, dass man Alkohol braucht, um ein raffiniertes und köstliches Getränk zu genießen? Mocktails sind die perfekte Möglichkeit, die Kunst der Mixologie ohne Spirituosen zu genießen. Diese alkoholfreien Getränke werden mit der gleichen Sorgfalt und geschmacklichen Komplexität zubereitet wie ihre alkoholhaltigen Pendants.\n\nEiner der Schlüssel zur Zubereitung großartiger Mocktails ist die Verwendung frischer, hochwertiger Zutaten. Frisch gepresste Säfte, aromatische Kräuter und erstklassige Mixer können aus einem einfachen Getränk etwas Außergewöhnliches machen. Probieren Sie die Kombination aus frischem Limettensaft mit Minzblättern und Ginger Beer für einen Virgin Moscow Mule, oder mixen Sie Kokosnusscreme mit Ananassaft für eine alkoholfreie Piña Colada.\n\nDie Schönheit von Mocktails liegt in ihrer Vielseitigkeit und Inklusivität. Sie sind perfekt für Fahrer, Menschen, die keinen Alkohol trinken, oder jeden, der ein erfrischendes, raffiniertes Getränk ohne die Wirkung von Spirituosen genießen möchte.",
+    "title": "Ohne Alkohol",
+    "content": "Ein guter Drink ohne Alkohol ist kein Cocktail, dem etwas fehlt. Er braucht nur dasselbe wie jeder andere: Säure, Süße und etwas, das dagegenhält.\n\nDieses Etwas ist in einem Moscow Mule gar nicht der Wodka, es ist das Ginger Beer. Lass den Wodka weg, nimm dafür etwas mehr Limette und ein scharfes Ginger Beer, und du hast einen Drink, der im Kupferbecher genauso beschlägt. Wodka schmeckt nach wenig, er fehlt hier kaum.\n\nBei der Piña Colada trägt die Kokoscreme. Ohne Rum wird sie süßer, also gleichst du mit einem Spritzer Limette aus. Gemixt wird sie wie immer, mit wenig Eis.\n\nWas fast immer hilft: frisch gepresste Zitrusfrucht, ein Filler mit Charakter statt Limonade, und dasselbe Glas wie beim Original. Wer nicht trinkt, soll nicht das Gefühl haben, am Kindertisch zu sitzen.",
     "image": "mocktailIdeas.jpeg",
     "author": "Maximilian Kallina",
     "date": "2025-01-02",
-    "linkedDrinks": ["moscowMule", "pinaColada"]
+    "linkedDrinks": [
+        "moscowMule",
+        "pinaColada"
+    ]
 }
