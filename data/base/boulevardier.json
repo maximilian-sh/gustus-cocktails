@@ -1,0 +1,33 @@
+{
+    "id": "boulevardier",
+    "image": "boulevardier.png",
+    "ingredients": [
+        {
+            "name": "bourbonWhiskey",
+            "amount": 45,
+            "unit": "ml"
+        },
+        {
+            "name": "campari",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "sweetVermouth",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "orangePeel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "tumbler",
+    "method": "stirred",
+    "tags": {
+        "flavorTags": ["bitter", "sweet"],
+        "spiritTags": ["whiskey"]
+    }
+}

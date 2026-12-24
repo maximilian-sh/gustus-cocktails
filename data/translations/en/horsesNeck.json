@@ -1,0 +1,12 @@
+{
+    "id": "horsesNeck",
+    "name": "Horse's Neck",
+    "tagline": "Cognac, ginger ale and one very long curl of lemon",
+    "instructions": "1. Hang a long spiral of lemon peel inside a highball glass and fill it with ice\n2. Add cognac\n3. Top with ginger ale\n4. Stir gently and finish with 2 dashes of Angostura bitters",
+    "ingredients": {
+        "cognac": "Cognac",
+        "gingerAle": "Ginger Ale",
+        "angosturaBitters": "Angostura Bitters",
+        "lemonPeel": "Lemon Peel"
+    }
+}

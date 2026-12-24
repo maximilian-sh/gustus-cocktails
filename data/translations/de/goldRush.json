@@ -1,0 +1,12 @@
+{
+    "id": "goldRush",
+    "name": "Gold Rush",
+    "tagline": "Ein Whiskey Sour mit Honig, New York um 2000",
+    "instructions": "1. Honig und Zitronensaft in einem Shaker verrühren, bis sich der Honig löst\n2. Bourbon Whiskey und Eis hinzufügen\n3. Gut schütteln\n4. In einen Tumbler über einen großen Eiswürfel abseihen\n5. Mit einer Zitronenzeste garnieren",
+    "ingredients": {
+        "bourbonWhiskey": "Bourbon Whiskey",
+        "lemonJuice": "Frischer Zitronensaft",
+        "honey": "Honig",
+        "lemonPeel": "Zitronenzeste"
+    }
+}

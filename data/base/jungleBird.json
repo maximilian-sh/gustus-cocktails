@@ -1,0 +1,37 @@
+{
+    "id": "jungleBird",
+    "image": "jungleBird.png",
+    "ingredients": [
+        {
+            "name": "darkRum",
+            "amount": 45,
+            "unit": "ml"
+        },
+        {
+            "name": "campari",
+            "amount": 22.5,
+            "unit": "ml"
+        },
+        {
+            "name": "pineappleJuice",
+            "amount": 45,
+            "unit": "ml"
+        },
+        {
+            "name": "limeJuice",
+            "amount": 15,
+            "unit": "ml"
+        },
+        {
+            "name": "simpleSyrup",
+            "amount": 15,
+            "unit": "ml"
+        }
+    ],
+    "glassType": "tumbler",
+    "method": "shaken",
+    "tags": {
+        "flavorTags": ["bitter", "fruity"],
+        "spiritTags": ["rum"]
+    }
+}

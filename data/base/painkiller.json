@@ -1,0 +1,38 @@
+{
+    "id": "painkiller",
+    "image": "painkiller.png",
+    "ingredients": [
+        {
+            "name": "darkRum",
+            "amount": 60,
+            "unit": "ml"
+        },
+        {
+            "name": "pineappleJuice",
+            "amount": 120,
+            "unit": "ml"
+        },
+        {
+            "name": "orangeJuice",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "coconutCream",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "nutmeg",
+            "amount": 1,
+            "unit": "pinch",
+            "optional": true
+        }
+    ],
+    "glassType": "hurricane",
+    "method": "shaken",
+    "tags": {
+        "flavorTags": ["fruity", "sweet"],
+        "spiritTags": ["rum"]
+    }
+}

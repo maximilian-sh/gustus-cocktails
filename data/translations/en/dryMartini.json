@@ -1,0 +1,11 @@
+{
+    "id": "dryMartini",
+    "name": "Dry Martini",
+    "tagline": "Mostly gin, very cold, with nothing in the way",
+    "instructions": "1. Add gin and dry vermouth to a mixing glass with ice\n2. Stir until well chilled\n3. Strain into a chilled martini glass\n4. Garnish with a twist of lemon peel or a green olive",
+    "ingredients": {
+        "gin": "Gin",
+        "dryVermouth": "Dry Vermouth",
+        "lemonPeel": "Lemon Peel"
+    }
+}

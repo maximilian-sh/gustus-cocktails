@@ -1,0 +1,12 @@
+{
+    "id": "virginMojito",
+    "name": "Virgin Mojito",
+    "tagline": "Minze, Limette, Soda und morgen ein klarer Kopf",
+    "instructions": "1. Minzblätter mit Zuckersirup und Limettensaft in einem Highball-Glas sanft andrücken\n2. Das Glas mit Crushed Ice füllen\n3. Mit Sodawasser auffüllen\n4. Von unten nach oben sanft umrühren\n5. Mit einem Minzzweig und einer Limettenscheibe garnieren",
+    "ingredients": {
+        "limeJuice": "Frischer Limettensaft",
+        "simpleSyrup": "Zuckersirup",
+        "mintLeaves": "Frische Minzblätter",
+        "clubSoda": "Sodawasser"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "id": "hemingwayDaiquiri",
+    "image": "hemingwayDaiquiri.png",
+    "ingredients": [
+        {
+            "name": "whiteRum",
+            "amount": 60,
+            "unit": "ml"
+        },
+        {
+            "name": "grapefruitJuice",
+            "amount": 40,
+            "unit": "ml"
+        },
+        {
+            "name": "maraschinoLiqueur",
+            "amount": 15,
+            "unit": "ml"
+        },
+        {
+            "name": "limeJuice",
+            "amount": 15,
+            "unit": "ml"
+        }
+    ],
+    "glassType": "cocktailCoupe",
+    "method": "shaken",
+    "tags": {
+        "flavorTags": ["sour", "fruity"],
+        "spiritTags": ["rum"]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "id": "boulevardier",
+    "name": "Boulevardier",
+    "tagline": "Der Negroni mit Bourbon, aus dem Paris der Zwanziger",
+    "instructions": "1. Bourbon Whiskey, Campari und süßen Wermut mit Eis in ein Rührglas geben\n2. Rühren, bis der Drink gut gekühlt ist\n3. In einen Tumbler über einen großen Eiswürfel abseihen\n4. Mit einer Orangenzeste garnieren",
+    "ingredients": {
+        "bourbonWhiskey": "Bourbon Whiskey",
+        "campari": "Campari",
+        "sweetVermouth": "Süßer Wermut",
+        "orangePeel": "Orangenzeste"
+    }
+}

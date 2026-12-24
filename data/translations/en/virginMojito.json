@@ -1,0 +1,12 @@
+{
+    "id": "virginMojito",
+    "name": "Virgin Mojito",
+    "tagline": "Mint, lime and soda, and a clear head afterwards",
+    "instructions": "1. Gently muddle the mint leaves with the simple syrup and lime juice in a highball glass\n2. Fill the glass with crushed ice\n3. Top with club soda\n4. Stir gently from the bottom up\n5. Garnish with a mint sprig and a lime wheel",
+    "ingredients": {
+        "limeJuice": "Fresh Lime Juice",
+        "simpleSyrup": "Simple Syrup",
+        "mintLeaves": "Fresh Mint Leaves",
+        "clubSoda": "Club Soda"
+    }
+}

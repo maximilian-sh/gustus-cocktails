@@ -1,0 +1,34 @@
+{
+    "id": "horsesNeck",
+    "image": "horsesNeck.png",
+    "ingredients": [
+        {
+            "name": "cognac",
+            "amount": 40,
+            "unit": "ml"
+        },
+        {
+            "name": "gingerAle",
+            "amount": 120,
+            "unit": "ml"
+        },
+        {
+            "name": "angosturaBitters",
+            "amount": 2,
+            "unit": "dash",
+            "optional": true
+        },
+        {
+            "name": "lemonPeel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "highball",
+    "method": "built",
+    "tags": {
+        "flavorTags": ["spicy", "sweet"],
+        "spiritTags": []
+    }
+}

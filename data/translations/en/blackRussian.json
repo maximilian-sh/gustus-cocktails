@@ -1,0 +1,10 @@
+{
+    "id": "blackRussian",
+    "name": "Black Russian",
+    "tagline": "Vodka and coffee liqueur, from Brussels, not Moscow",
+    "instructions": "1. Fill a tumbler with ice\n2. Add vodka\n3. Add coffee liqueur\n4. Stir until well chilled",
+    "ingredients": {
+        "vodka": "Vodka",
+        "coffeeLiqueur": "Coffee Liqueur"
+    }
+}

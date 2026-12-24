@@ -1,0 +1,12 @@
+{
+    "id": "irishCoffee",
+    "name": "Irish Coffee",
+    "tagline": "Hot coffee and whiskey, sipped through cold cream",
+    "instructions": "1. Warm a heatproof glass mug with hot water, then empty it\n2. Lightly whip the heavy cream until it thickens but still pours\n3. Add the sugar cubes and hot coffee to the mug and stir until dissolved\n4. Stir in the Irish whiskey\n5. Pour the cream over the back of a spoon so it floats on top",
+    "ingredients": {
+        "irishWhiskey": "Irish Whiskey",
+        "hotCoffee": "Hot Coffee",
+        "sugarCubes": "Sugar Cubes",
+        "cream": "Heavy Cream"
+    }
+}

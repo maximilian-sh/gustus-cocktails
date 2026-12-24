@@ -1,0 +1,12 @@
+{
+    "id": "shirleyTemple",
+    "name": "Shirley Temple",
+    "tagline": "Ginger ale and grenadine, Hollywood since the 1930s",
+    "instructions": "1. Fill a highball glass with ice\n2. Add grenadine and lime juice\n3. Top with ginger ale\n4. Stir gently and garnish with a maraschino cherry",
+    "ingredients": {
+        "gingerAle": "Ginger Ale",
+        "grenadine": "Grenadine",
+        "limeJuice": "Fresh Lime Juice",
+        "maraschinoCherry": "Maraschino Cherry"
+    }
+}

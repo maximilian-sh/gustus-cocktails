@@ -1,0 +1,27 @@
+{
+    "id": "whiteRussian",
+    "image": "whiteRussian.png",
+    "ingredients": [
+        {
+            "name": "vodka",
+            "amount": 50,
+            "unit": "ml"
+        },
+        {
+            "name": "coffeeLiqueur",
+            "amount": 20,
+            "unit": "ml"
+        },
+        {
+            "name": "cream",
+            "amount": 30,
+            "unit": "ml"
+        }
+    ],
+    "glassType": "tumbler",
+    "method": "stirred",
+    "tags": {
+        "flavorTags": ["sweet"],
+        "spiritTags": ["vodka"]
+    }
+}

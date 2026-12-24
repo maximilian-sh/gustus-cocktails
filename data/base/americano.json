@@ -1,0 +1,33 @@
+{
+    "id": "americano",
+    "image": "americano.png",
+    "ingredients": [
+        {
+            "name": "campari",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "sweetVermouth",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "clubSoda",
+            "amount": 90,
+            "unit": "ml"
+        },
+        {
+            "name": "orangeSlice",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "highball",
+    "method": "built",
+    "tags": {
+        "flavorTags": ["bitter", "sweet"],
+        "spiritTags": []
+    }
+}

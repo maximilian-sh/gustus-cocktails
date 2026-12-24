@@ -1,0 +1,11 @@
+{
+    "id": "dryMartini",
+    "name": "Dry Martini",
+    "tagline": "Fast nur Gin, eiskalt, und kein Wort zu viel",
+    "instructions": "1. Gin und trockenen Wermut mit Eis in ein Rührglas geben\n2. Rühren, bis der Drink gut gekühlt ist\n3. In ein gekühltes Martiniglas abseihen\n4. Mit einer Zitronenzeste oder einer grünen Olive garnieren",
+    "ingredients": {
+        "gin": "Gin",
+        "dryVermouth": "Trockener Wermut",
+        "lemonPeel": "Zitronenzeste"
+    }
+}

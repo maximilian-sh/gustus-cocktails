@@ -1,0 +1,33 @@
+{
+    "id": "shirleyTemple",
+    "image": "shirleyTemple.png",
+    "ingredients": [
+        {
+            "name": "gingerAle",
+            "amount": 150,
+            "unit": "ml"
+        },
+        {
+            "name": "grenadine",
+            "amount": 15,
+            "unit": "ml"
+        },
+        {
+            "name": "limeJuice",
+            "amount": 10,
+            "unit": "ml"
+        },
+        {
+            "name": "maraschinoCherry",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "highball",
+    "method": "built",
+    "tags": {
+        "flavorTags": ["sweet", "fruity"],
+        "spiritTags": ["virgin"]
+    }
+}

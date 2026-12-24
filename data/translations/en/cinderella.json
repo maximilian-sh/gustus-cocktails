@@ -1,0 +1,14 @@
+{
+    "id": "cinderella",
+    "name": "Cinderella",
+    "tagline": "Three juices and soda, still good after midnight",
+    "instructions": "1. Add orange juice, pineapple juice, lemon juice, and grenadine to a shaker with ice\n2. Shake well\n3. Strain into a highball glass filled with ice\n4. Top with club soda and stir gently\n5. Garnish with an orange slice",
+    "ingredients": {
+        "orangeJuice": "Fresh Orange Juice",
+        "pineappleJuice": "Pineapple Juice",
+        "lemonJuice": "Fresh Lemon Juice",
+        "grenadine": "Grenadine",
+        "clubSoda": "Club Soda",
+        "orangeSlice": "Orange Slice"
+    }
+}

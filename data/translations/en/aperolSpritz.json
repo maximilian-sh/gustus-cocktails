@@ -1,0 +1,12 @@
+{
+    "id": "aperolSpritz",
+    "name": "Aperol Spritz",
+    "tagline": "Orange, bitter and light, while the sun is still up",
+    "instructions": "1. Fill a wine glass with ice\n2. Pour in the prosecco, then the Aperol\n3. Add a splash of club soda\n4. Stir gently and garnish with an orange slice",
+    "ingredients": {
+        "prosecco": "Prosecco",
+        "aperol": "Aperol",
+        "clubSoda": "Club Soda",
+        "orangeSlice": "Orange Slice"
+    }
+}

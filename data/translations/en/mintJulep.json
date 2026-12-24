@@ -1,0 +1,11 @@
+{
+    "id": "mintJulep",
+    "name": "Mint Julep",
+    "tagline": "Bourbon, mint and crushed ice, Kentucky in early May",
+    "instructions": "1. Gently muddle the mint leaves with the simple syrup in a tumbler\n2. Add the bourbon whiskey and fill the glass with crushed ice\n3. Stir until the glass is frosted and cold\n4. Top up with crushed ice\n5. Garnish with a large mint sprig",
+    "ingredients": {
+        "bourbonWhiskey": "Bourbon Whiskey",
+        "simpleSyrup": "Simple Syrup",
+        "mintLeaves": "Fresh Mint Leaves"
+    }
+}

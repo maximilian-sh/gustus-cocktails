@@ -1,0 +1,12 @@
+{
+    "id": "lastWord",
+    "name": "Last Word",
+    "tagline": "Four equal parts, herbal and sharp, from old Detroit",
+    "instructions": "1. Add gin, green Chartreuse, maraschino liqueur, and lime juice to a shaker with ice\n2. Shake well\n3. Double strain into a chilled cocktail coupe\n4. Serve without a garnish or add a maraschino cherry",
+    "ingredients": {
+        "gin": "Gin",
+        "greenChartreuse": "Green Chartreuse",
+        "maraschinoLiqueur": "Maraschino Liqueur",
+        "limeJuice": "Fresh Lime Juice"
+    }
+}

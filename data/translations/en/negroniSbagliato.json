@@ -1,0 +1,12 @@
+{
+    "id": "negroniSbagliato",
+    "name": "Negroni Sbagliato",
+    "tagline": "A Negroni gone wrong in Milan, with bubbles for gin",
+    "instructions": "1. Fill a tumbler with ice\n2. Add Campari and sweet vermouth\n3. Top with prosecco\n4. Stir gently and garnish with an orange slice",
+    "ingredients": {
+        "campari": "Campari",
+        "sweetVermouth": "Sweet Vermouth",
+        "prosecco": "Prosecco",
+        "orangeSlice": "Orange Slice"
+    }
+}

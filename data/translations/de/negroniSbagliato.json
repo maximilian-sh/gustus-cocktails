@@ -1,0 +1,12 @@
+{
+    "id": "negroniSbagliato",
+    "name": "Negroni Sbagliato",
+    "tagline": "Prosecco statt Gin. Mailands schönstes Versehen",
+    "instructions": "1. Einen Tumbler mit Eis füllen\n2. Campari und süßen Wermut hinzufügen\n3. Mit Prosecco auffüllen\n4. Sanft umrühren und mit einer Orangenscheibe garnieren",
+    "ingredients": {
+        "campari": "Campari",
+        "sweetVermouth": "Süßer Wermut",
+        "prosecco": "Prosecco",
+        "orangeSlice": "Orangenscheibe"
+    }
+}

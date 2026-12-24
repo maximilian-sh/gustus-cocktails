@@ -1,0 +1,12 @@
+{
+    "id": "oldPal",
+    "name": "Old Pal",
+    "tagline": "Rye, Campari, dry vermouth. A friend who speaks plainly",
+    "instructions": "1. Add rye whiskey, Campari, and dry vermouth to a mixing glass with ice\n2. Stir until well chilled\n3. Strain into a chilled cocktail coupe\n4. Garnish with a twist of lemon peel",
+    "ingredients": {
+        "ryeWhiskey": "Rye Whiskey",
+        "campari": "Campari",
+        "dryVermouth": "Dry Vermouth",
+        "lemonPeel": "Lemon Peel"
+    }
+}

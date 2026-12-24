@@ -1,0 +1,11 @@
+{
+    "id": "whiteRussian",
+    "name": "White Russian",
+    "tagline": "Vodka, coffee and cream, for people in a bathrobe",
+    "instructions": "1. Fill a tumbler with ice\n2. Add vodka and coffee liqueur\n3. Stir until well chilled\n4. Slowly pour the heavy cream over the back of a spoon so it floats on top",
+    "ingredients": {
+        "vodka": "Vodka",
+        "coffeeLiqueur": "Coffee Liqueur",
+        "cream": "Heavy Cream"
+    }
+}

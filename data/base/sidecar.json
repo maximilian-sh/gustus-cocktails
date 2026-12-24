@@ -1,0 +1,33 @@
+{
+    "id": "sidecar",
+    "image": "sidecar.png",
+    "ingredients": [
+        {
+            "name": "cognac",
+            "amount": 50,
+            "unit": "ml"
+        },
+        {
+            "name": "tripleSec",
+            "amount": 20,
+            "unit": "ml"
+        },
+        {
+            "name": "lemonJuice",
+            "amount": 20,
+            "unit": "ml"
+        },
+        {
+            "name": "orangePeel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "cocktailCoupe",
+    "method": "shaken",
+    "tags": {
+        "flavorTags": ["sour", "sweet"],
+        "spiritTags": []
+    }
+}

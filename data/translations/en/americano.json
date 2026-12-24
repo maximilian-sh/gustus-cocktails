@@ -1,0 +1,12 @@
+{
+    "id": "americano",
+    "name": "Americano",
+    "tagline": "Bitter, light and long, for the hour before the Negroni",
+    "instructions": "1. Fill a highball glass with ice\n2. Add Campari and sweet vermouth\n3. Top with club soda\n4. Stir gently and garnish with an orange slice",
+    "ingredients": {
+        "campari": "Campari",
+        "sweetVermouth": "Sweet Vermouth",
+        "clubSoda": "Club Soda",
+        "orangeSlice": "Orange Slice"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "id": "sidecar",
+    "name": "Sidecar",
+    "tagline": "Cognac, Orange, Zitrone, seit hundert Jahren in Form",
+    "instructions": "1. Cognac, Triple Sec und Zitronensaft mit Eis in einen Shaker geben\n2. Gut schütteln\n3. Doppelt in eine gekühlte Cocktailschale abseihen\n4. Mit einer Orangenzeste garnieren",
+    "ingredients": {
+        "cognac": "Cognac",
+        "tripleSec": "Triple Sec",
+        "lemonJuice": "Frischer Zitronensaft",
+        "orangePeel": "Orangenzeste"
+    }
+}

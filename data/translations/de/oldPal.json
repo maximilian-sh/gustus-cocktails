@@ -1,0 +1,12 @@
+{
+    "id": "oldPal",
+    "name": "Old Pal",
+    "tagline": "Trocken, bitter, direkt. Wie ein alter Freund eben",
+    "instructions": "1. Rye Whiskey, Campari und trockenen Wermut mit Eis in ein Rührglas geben\n2. Rühren, bis der Drink gut gekühlt ist\n3. In eine gekühlte Cocktailschale abseihen\n4. Mit einer Zitronenzeste garnieren",
+    "ingredients": {
+        "ryeWhiskey": "Rye Whiskey",
+        "campari": "Campari",
+        "dryVermouth": "Trockener Wermut",
+        "lemonPeel": "Zitronenzeste"
+    }
+}

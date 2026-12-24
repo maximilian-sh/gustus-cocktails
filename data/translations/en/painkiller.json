@@ -1,0 +1,13 @@
+{
+    "id": "painkiller",
+    "name": "Painkiller",
+    "tagline": "Rum, coconut and nutmeg from a beach bar with no dock",
+    "instructions": "1. Add dark rum, pineapple juice, orange juice, and coconut cream to a shaker with ice\n2. Shake well\n3. Strain into a hurricane glass filled with crushed ice\n4. Grate a little nutmeg on top\n5. Garnish with a pineapple wedge",
+    "ingredients": {
+        "darkRum": "Dark Rum",
+        "pineappleJuice": "Pineapple Juice",
+        "orangeJuice": "Fresh Orange Juice",
+        "coconutCream": "Coconut Cream",
+        "nutmeg": "Nutmeg"
+    }
+}

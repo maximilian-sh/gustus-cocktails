@@ -1,0 +1,15 @@
+{
+    "id": "virginMary",
+    "name": "Virgin Mary",
+    "tagline": "Alles, was eine Bloody Mary kann, nur ohne Wodka",
+    "instructions": "1. Tomatensaft, Zitronensaft, Worcestersauce und Tabasco mit Eis in ein Rührglas geben\n2. Mit Salz und schwarzem Pfeffer würzen\n3. Sanft rühren, bis der Drink gut gekühlt ist\n4. In ein mit Eis gefülltes Highball-Glas abseihen\n5. Mit einem Selleriestängel garnieren",
+    "ingredients": {
+        "tomatoJuice": "Tomatensaft",
+        "lemonJuice": "Frischer Zitronensaft",
+        "worcestershireSauce": "Worcestersauce",
+        "tabascoSauce": "Tabasco",
+        "salt": "Salz",
+        "blackPepper": "Schwarzer Pfeffer",
+        "celeryStick": "Selleriestängel"
+    }
+}

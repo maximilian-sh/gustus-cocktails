@@ -1,0 +1,32 @@
+{
+    "id": "cloverClub",
+    "image": "cloverClub.png",
+    "ingredients": [
+        {
+            "name": "gin",
+            "amount": 45,
+            "unit": "ml"
+        },
+        {
+            "name": "lemonJuice",
+            "amount": 15,
+            "unit": "ml"
+        },
+        {
+            "name": "raspberrySyrup",
+            "amount": 15,
+            "unit": "ml"
+        },
+        {
+            "name": "eggWhite",
+            "amount": 1,
+            "unit": "whole"
+        }
+    ],
+    "glassType": "cocktailCoupe",
+    "method": "shaken",
+    "tags": {
+        "flavorTags": ["fruity", "sour"],
+        "spiritTags": ["gin"]
+    }
+}

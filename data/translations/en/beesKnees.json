@@ -1,0 +1,12 @@
+{
+    "id": "beesKnees",
+    "name": "Bee's Knees",
+    "tagline": "Prohibition gin, smoothed over with honey and lemon",
+    "instructions": "1. Stir honey and lemon juice in a shaker until the honey dissolves\n2. Add gin and ice\n3. Shake well\n4. Double strain into a chilled cocktail coupe\n5. Garnish with a twist of lemon peel",
+    "ingredients": {
+        "gin": "Gin",
+        "lemonJuice": "Fresh Lemon Juice",
+        "honey": "Honey",
+        "lemonPeel": "Lemon Peel"
+    }
+}

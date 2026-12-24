@@ -1,0 +1,13 @@
+{
+    "id": "jungleBird",
+    "name": "Jungle Bird",
+    "tagline": "Kuala Lumpur, 1970s: dark rum, pineapple and Campari",
+    "instructions": "1. Add dark rum, Campari, pineapple juice, lime juice, and simple syrup to a shaker with ice\n2. Shake well\n3. Strain into a tumbler filled with ice\n4. Garnish with a pineapple wedge",
+    "ingredients": {
+        "darkRum": "Dark Rum",
+        "campari": "Campari",
+        "pineappleJuice": "Pineapple Juice",
+        "limeJuice": "Fresh Lime Juice",
+        "simpleSyrup": "Simple Syrup"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "id": "cubaLibre",
+    "name": "Cuba Libre",
+    "tagline": "Rum und Cola, aber erst die Limette macht den Drink",
+    "instructions": "1. Ein Highball-Glas mit Eis füllen\n2. Weißen Rum und Limettensaft hinzufügen\n3. Mit Cola auffüllen\n4. Sanft umrühren und mit einer Limettenspalte garnieren",
+    "ingredients": {
+        "whiteRum": "Weißer Rum",
+        "limeJuice": "Frischer Limettensaft",
+        "cola": "Cola",
+        "limeWedge": "Limettenspalte"
+    }
+}

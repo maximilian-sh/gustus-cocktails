@@ -1,0 +1,12 @@
+{
+    "id": "lastWord",
+    "name": "Last Word",
+    "tagline": "Vier gleiche Teile aus Detroit, und keiner gibt nach",
+    "instructions": "1. Gin, grüne Chartreuse, Maraschino-Likör und Limettensaft mit Eis in einen Shaker geben\n2. Gut schütteln\n3. Doppelt in eine gekühlte Cocktailschale abseihen\n4. Ohne Garnitur servieren oder eine Maraschinokirsche dazugeben",
+    "ingredients": {
+        "gin": "Gin",
+        "greenChartreuse": "Grüne Chartreuse",
+        "maraschinoLiqueur": "Maraschino-Likör",
+        "limeJuice": "Frischer Limettensaft"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "id": "cubaLibre",
+    "image": "cubaLibre.png",
+    "ingredients": [
+        {
+            "name": "whiteRum",
+            "amount": 50,
+            "unit": "ml"
+        },
+        {
+            "name": "limeJuice",
+            "amount": 10,
+            "unit": "ml"
+        },
+        {
+            "name": "cola",
+            "amount": 120,
+            "unit": "ml"
+        },
+        {
+            "name": "limeWedge",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "highball",
+    "method": "built",
+    "tags": {
+        "flavorTags": ["sweet", "sour"],
+        "spiritTags": ["rum"]
+    }
+}

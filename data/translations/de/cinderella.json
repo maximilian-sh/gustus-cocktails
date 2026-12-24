@@ -1,0 +1,14 @@
+{
+    "id": "cinderella",
+    "name": "Cinderella",
+    "tagline": "Drei Säfte und Soda, auch nach Mitternacht noch gut",
+    "instructions": "1. Orangensaft, Ananassaft, Zitronensaft und Grenadine mit Eis in einen Shaker geben\n2. Gut schütteln\n3. In ein mit Eis gefülltes Highball-Glas abseihen\n4. Mit Sodawasser auffüllen und sanft umrühren\n5. Mit einer Orangenscheibe garnieren",
+    "ingredients": {
+        "orangeJuice": "Frischer Orangensaft",
+        "pineappleJuice": "Ananassaft",
+        "lemonJuice": "Frischer Zitronensaft",
+        "grenadine": "Grenadine",
+        "clubSoda": "Sodawasser",
+        "orangeSlice": "Orangenscheibe"
+    }
+}

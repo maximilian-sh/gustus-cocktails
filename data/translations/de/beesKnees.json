@@ -1,0 +1,12 @@
+{
+    "id": "beesKnees",
+    "name": "Bee's Knees",
+    "tagline": "Honig und Zitrone machten einst schlechten Gin trinkbar",
+    "instructions": "1. Honig und Zitronensaft in einem Shaker verrühren, bis sich der Honig löst\n2. Gin und Eis hinzufügen\n3. Gut schütteln\n4. Doppelt in eine gekühlte Cocktailschale abseihen\n5. Mit einer Zitronenzeste garnieren",
+    "ingredients": {
+        "gin": "Gin",
+        "lemonJuice": "Frischer Zitronensaft",
+        "honey": "Honig",
+        "lemonPeel": "Zitronenzeste"
+    }
+}

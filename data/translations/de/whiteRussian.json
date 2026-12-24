@@ -1,0 +1,11 @@
+{
+    "id": "whiteRussian",
+    "name": "White Russian",
+    "tagline": "Wodka, Kaffee, Sahne. Bademantel erlaubt",
+    "instructions": "1. Einen Tumbler mit Eis füllen\n2. Wodka und Kaffeelikör hinzufügen\n3. Rühren, bis der Drink gut gekühlt ist\n4. Sahne langsam über einen Löffelrücken gießen, sodass sie oben schwimmt",
+    "ingredients": {
+        "vodka": "Wodka",
+        "coffeeLiqueur": "Kaffeelikör",
+        "cream": "Sahne"
+    }
+}

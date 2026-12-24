@@ -1,0 +1,12 @@
+{
+    "id": "boulevardier",
+    "name": "Boulevardier",
+    "tagline": "The Negroni's bourbon cousin, from Paris in the 1920s",
+    "instructions": "1. Add bourbon whiskey, Campari, and sweet vermouth to a mixing glass with ice\n2. Stir until well chilled\n3. Strain into a tumbler over a large ice cube\n4. Garnish with an orange peel",
+    "ingredients": {
+        "bourbonWhiskey": "Bourbon Whiskey",
+        "campari": "Campari",
+        "sweetVermouth": "Sweet Vermouth",
+        "orangePeel": "Orange Peel"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "id": "aviation",
+    "name": "Aviation",
+    "tagline": "Gin, Kirsche und Zitrone, trocken wie Höhenluft",
+    "instructions": "1. Gin, Maraschino-Likör und Zitronensaft mit Eis in einen Shaker geben\n2. Gut schütteln\n3. Doppelt in eine gekühlte Cocktailschale abseihen\n4. Mit einer Maraschinokirsche garnieren",
+    "ingredients": {
+        "gin": "Gin",
+        "maraschinoLiqueur": "Maraschino-Likör",
+        "lemonJuice": "Frischer Zitronensaft"
+    }
+}

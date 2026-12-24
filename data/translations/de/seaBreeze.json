@@ -1,0 +1,12 @@
+{
+    "id": "seaBreeze",
+    "name": "Sea Breeze",
+    "tagline": "Herb, rosa und kühl wie der erste Wind am Abend",
+    "instructions": "1. Ein Highball-Glas mit Eis füllen\n2. Wodka und Cranberrysaft hinzufügen\n3. Mit Grapefruitsaft auffüllen\n4. Sanft umrühren und mit einer Limettenspalte garnieren",
+    "ingredients": {
+        "vodka": "Wodka",
+        "cranberryJuice": "Cranberrysaft",
+        "grapefruitJuice": "Frischer Grapefruitsaft",
+        "limeWedge": "Limettenspalte"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "id": "whiteLady",
+    "name": "White Lady",
+    "tagline": "Blass, seidig und herber, als der Name klingt",
+    "instructions": "1. Gin, Triple Sec, Zitronensaft und Eiweiß in einen Shaker geben\n2. Ohne Eis kräftig schütteln, bis das Eiweiß schäumt (ohne Eiweiß entfällt dieser Schritt)\n3. Eis hinzufügen und erneut schütteln, bis der Drink gut gekühlt ist\n4. Doppelt in eine gekühlte Cocktailschale abseihen\n5. Mit einer Zitronenzeste garnieren",
+    "ingredients": {
+        "gin": "Gin",
+        "tripleSec": "Triple Sec",
+        "lemonJuice": "Frischer Zitronensaft",
+        "eggWhite": "Eiweiß"
+    }
+}

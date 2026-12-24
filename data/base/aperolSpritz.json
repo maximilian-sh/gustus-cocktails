@@ -1,0 +1,33 @@
+{
+    "id": "aperolSpritz",
+    "image": "aperolSpritz.png",
+    "ingredients": [
+        {
+            "name": "prosecco",
+            "amount": 90,
+            "unit": "ml"
+        },
+        {
+            "name": "aperol",
+            "amount": 60,
+            "unit": "ml"
+        },
+        {
+            "name": "clubSoda",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "orangeSlice",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "wine",
+    "method": "built",
+    "tags": {
+        "flavorTags": ["bitter", "sweet"],
+        "spiritTags": []
+    }
+}

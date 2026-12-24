@@ -1,0 +1,12 @@
+{
+    "id": "cloverClub",
+    "name": "Clover Club",
+    "tagline": "Raspberry pink, properly sour, older than Prohibition",
+    "instructions": "1. Add gin, lemon juice, raspberry syrup, and egg white to a shaker\n2. Shake hard without ice to foam the egg white\n3. Add ice and shake again until well chilled\n4. Double strain into a chilled cocktail coupe\n5. Garnish with fresh raspberries",
+    "ingredients": {
+        "gin": "Gin",
+        "lemonJuice": "Fresh Lemon Juice",
+        "raspberrySyrup": "Raspberry Syrup",
+        "eggWhite": "Egg White"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "id": "virginMary",
+    "name": "Virgin Mary",
+    "tagline": "All the pepper of a Bloody Mary, none of the vodka",
+    "instructions": "1. Add tomato juice, lemon juice, Worcestershire sauce, and Tabasco to a mixing glass with ice\n2. Season with salt and black pepper\n3. Stir gently until well chilled\n4. Strain into a highball glass filled with ice\n5. Garnish with a celery stick",
+    "ingredients": {
+        "tomatoJuice": "Tomato Juice",
+        "lemonJuice": "Fresh Lemon Juice",
+        "worcestershireSauce": "Worcestershire Sauce",
+        "tabascoSauce": "Tabasco",
+        "salt": "Salt",
+        "blackPepper": "Black Pepper",
+        "celeryStick": "Celery Stick"
+    }
+}

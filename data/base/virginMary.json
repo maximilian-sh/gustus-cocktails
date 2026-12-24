@@ -1,0 +1,48 @@
+{
+    "id": "virginMary",
+    "image": "virginMary.png",
+    "ingredients": [
+        {
+            "name": "tomatoJuice",
+            "amount": 120,
+            "unit": "ml"
+        },
+        {
+            "name": "lemonJuice",
+            "amount": 15,
+            "unit": "ml"
+        },
+        {
+            "name": "worcestershireSauce",
+            "amount": 2,
+            "unit": "dash"
+        },
+        {
+            "name": "tabascoSauce",
+            "amount": 2,
+            "unit": "dash"
+        },
+        {
+            "name": "salt",
+            "amount": 1,
+            "unit": "pinch"
+        },
+        {
+            "name": "blackPepper",
+            "amount": 1,
+            "unit": "pinch"
+        },
+        {
+            "name": "celeryStick",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "highball",
+    "method": "stirred",
+    "tags": {
+        "flavorTags": ["spicy", "sour"],
+        "spiritTags": ["virgin"]
+    }
+}

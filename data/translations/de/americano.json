@@ -1,0 +1,12 @@
+{
+    "id": "americano",
+    "name": "Americano",
+    "tagline": "Bitter und leicht, für die Stunde vor dem Negroni",
+    "instructions": "1. Ein Highball-Glas mit Eis füllen\n2. Campari und süßen Wermut hinzufügen\n3. Mit Sodawasser auffüllen\n4. Sanft umrühren und mit einer Orangenscheibe garnieren",
+    "ingredients": {
+        "campari": "Campari",
+        "sweetVermouth": "Süßer Wermut",
+        "clubSoda": "Sodawasser",
+        "orangeSlice": "Orangenscheibe"
+    }
+}

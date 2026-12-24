@@ -1,0 +1,12 @@
+{
+    "id": "aperolSpritz",
+    "name": "Aperol Spritz",
+    "tagline": "Bitter, orange und leicht, solange die Sonne noch steht",
+    "instructions": "1. Ein Weinglas mit Eis füllen\n2. Erst Prosecco, dann Aperol eingießen\n3. Mit einem Schuss Sodawasser abrunden\n4. Sanft umrühren und mit einer Orangenscheibe garnieren",
+    "ingredients": {
+        "prosecco": "Prosecco",
+        "aperol": "Aperol",
+        "clubSoda": "Sodawasser",
+        "orangeSlice": "Orangenscheibe"
+    }
+}

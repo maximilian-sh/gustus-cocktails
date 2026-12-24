@@ -1,0 +1,12 @@
+{
+    "id": "hemingwayDaiquiri",
+    "name": "Hemingway Daiquiri",
+    "tagline": "Grapefruit instead of sugar, as Hemingway asked for it",
+    "instructions": "1. Add white rum, grapefruit juice, maraschino liqueur, and lime juice to a shaker with ice\n2. Shake well\n3. Double strain into a chilled cocktail coupe\n4. Garnish with a lime wheel",
+    "ingredients": {
+        "whiteRum": "White Rum",
+        "grapefruitJuice": "Fresh Grapefruit Juice",
+        "maraschinoLiqueur": "Maraschino Liqueur",
+        "limeJuice": "Fresh Lime Juice"
+    }
+}

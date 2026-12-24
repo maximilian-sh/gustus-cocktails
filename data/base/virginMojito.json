@@ -1,0 +1,32 @@
+{
+    "id": "virginMojito",
+    "image": "virginMojito.png",
+    "ingredients": [
+        {
+            "name": "limeJuice",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "simpleSyrup",
+            "amount": 22.5,
+            "unit": "ml"
+        },
+        {
+            "name": "mintLeaves",
+            "amount": 10,
+            "unit": "leaves"
+        },
+        {
+            "name": "clubSoda",
+            "amount": 120,
+            "unit": "ml"
+        }
+    ],
+    "glassType": "highball",
+    "method": "muddled",
+    "tags": {
+        "flavorTags": ["sour", "sweet"],
+        "spiritTags": ["virgin"]
+    }
+}

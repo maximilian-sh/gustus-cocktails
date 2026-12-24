@@ -1,0 +1,27 @@
+{
+    "id": "aviation",
+    "image": "aviation.png",
+    "ingredients": [
+        {
+            "name": "gin",
+            "amount": 45,
+            "unit": "ml"
+        },
+        {
+            "name": "maraschinoLiqueur",
+            "amount": 15,
+            "unit": "ml"
+        },
+        {
+            "name": "lemonJuice",
+            "amount": 15,
+            "unit": "ml"
+        }
+    ],
+    "glassType": "cocktailCoupe",
+    "method": "shaken",
+    "tags": {
+        "flavorTags": ["sour", "sweet"],
+        "spiritTags": ["gin"]
+    }
+}

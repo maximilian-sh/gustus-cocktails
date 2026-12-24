@@ -1,0 +1,12 @@
+{
+    "id": "tequilaSunrise",
+    "name": "Tequila Sunrise",
+    "tagline": "Unten rot, oben orange, und bitte nicht umrühren",
+    "instructions": "1. Ein Highball-Glas mit Eis füllen\n2. Tequila und Orangensaft hinzufügen\n3. Grenadine langsam eingießen und absinken lassen\n4. Ohne Umrühren mit einer Orangenscheibe garnieren",
+    "ingredients": {
+        "tequila": "Tequila",
+        "orangeJuice": "Frischer Orangensaft",
+        "grenadine": "Grenadine",
+        "orangeSlice": "Orangenscheibe"
+    }
+}

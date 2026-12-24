@@ -1,0 +1,13 @@
+{
+    "id": "jungleBird",
+    "name": "Jungle Bird",
+    "tagline": "Tiki mit Campari, aus dem Kuala Lumpur der Siebziger",
+    "instructions": "1. Dunklen Rum, Campari, Ananassaft, Limettensaft und Zuckersirup mit Eis in einen Shaker geben\n2. Gut schütteln\n3. In einen mit Eis gefüllten Tumbler abseihen\n4. Mit einem Ananasstück garnieren",
+    "ingredients": {
+        "darkRum": "Dunkler Rum",
+        "campari": "Campari",
+        "pineappleJuice": "Ananassaft",
+        "limeJuice": "Frischer Limettensaft",
+        "simpleSyrup": "Zuckersirup"
+    }
+}

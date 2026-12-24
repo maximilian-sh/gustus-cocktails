@@ -1,0 +1,33 @@
+{
+    "id": "tequilaSunrise",
+    "image": "tequilaSunrise.png",
+    "ingredients": [
+        {
+            "name": "tequila",
+            "amount": 45,
+            "unit": "ml"
+        },
+        {
+            "name": "orangeJuice",
+            "amount": 90,
+            "unit": "ml"
+        },
+        {
+            "name": "grenadine",
+            "amount": 15,
+            "unit": "ml"
+        },
+        {
+            "name": "orangeSlice",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "highball",
+    "method": "built",
+    "tags": {
+        "flavorTags": ["fruity", "sweet"],
+        "spiritTags": ["tequila"]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "id": "hemingwayDaiquiri",
+    "name": "Hemingway Daiquiri",
+    "tagline": "Grapefruit statt Zucker, so wollte es Hemingway",
+    "instructions": "1. Weißen Rum, Grapefruitsaft, Maraschino-Likör und Limettensaft mit Eis in einen Shaker geben\n2. Gut schütteln\n3. Doppelt in eine gekühlte Cocktailschale abseihen\n4. Mit einer Limettenscheibe garnieren",
+    "ingredients": {
+        "whiteRum": "Weißer Rum",
+        "grapefruitJuice": "Frischer Grapefruitsaft",
+        "maraschinoLiqueur": "Maraschino-Likör",
+        "limeJuice": "Frischer Limettensaft"
+    }
+}

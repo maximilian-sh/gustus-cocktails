@@ -1,0 +1,33 @@
+{
+    "id": "seaBreeze",
+    "image": "seaBreeze.png",
+    "ingredients": [
+        {
+            "name": "vodka",
+            "amount": 40,
+            "unit": "ml"
+        },
+        {
+            "name": "cranberryJuice",
+            "amount": 120,
+            "unit": "ml"
+        },
+        {
+            "name": "grapefruitJuice",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "limeWedge",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "highball",
+    "method": "built",
+    "tags": {
+        "flavorTags": ["fruity", "sour"],
+        "spiritTags": ["vodka"]
+    }
+}

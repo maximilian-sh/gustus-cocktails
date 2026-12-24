@@ -1,0 +1,27 @@
+{
+    "id": "gimlet",
+    "image": "gimlet.png",
+    "ingredients": [
+        {
+            "name": "gin",
+            "amount": 60,
+            "unit": "ml"
+        },
+        {
+            "name": "limeJuice",
+            "amount": 22.5,
+            "unit": "ml"
+        },
+        {
+            "name": "simpleSyrup",
+            "amount": 15,
+            "unit": "ml"
+        }
+    ],
+    "glassType": "cocktailCoupe",
+    "method": "shaken",
+    "tags": {
+        "flavorTags": ["sour", "sweet"],
+        "spiritTags": ["gin"]
+    }
+}

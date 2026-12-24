@@ -1,0 +1,33 @@
+{
+    "id": "oldPal",
+    "image": "oldPal.png",
+    "ingredients": [
+        {
+            "name": "ryeWhiskey",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "campari",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "dryVermouth",
+            "amount": 30,
+            "unit": "ml"
+        },
+        {
+            "name": "lemonPeel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "cocktailCoupe",
+    "method": "stirred",
+    "tags": {
+        "flavorTags": ["bitter"],
+        "spiritTags": ["whiskey"]
+    }
+}

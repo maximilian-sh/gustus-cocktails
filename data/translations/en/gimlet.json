@@ -1,0 +1,11 @@
+{
+    "id": "gimlet",
+    "name": "Gimlet",
+    "tagline": "Gin and lime, short and sharp, a Navy habit that stuck",
+    "instructions": "1. Add gin, lime juice, and simple syrup to a shaker with ice\n2. Shake well\n3. Double strain into a chilled cocktail coupe\n4. Garnish with a lime wheel",
+    "ingredients": {
+        "gin": "Gin",
+        "limeJuice": "Fresh Lime Juice",
+        "simpleSyrup": "Simple Syrup"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "id": "lastWord",
+    "image": "lastWord.png",
+    "ingredients": [
+        {
+            "name": "gin",
+            "amount": 22.5,
+            "unit": "ml"
+        },
+        {
+            "name": "greenChartreuse",
+            "amount": 22.5,
+            "unit": "ml"
+        },
+        {
+            "name": "maraschinoLiqueur",
+            "amount": 22.5,
+            "unit": "ml"
+        },
+        {
+            "name": "limeJuice",
+            "amount": 22.5,
+            "unit": "ml"
+        }
+    ],
+    "glassType": "cocktailCoupe",
+    "method": "shaken",
+    "tags": {
+        "flavorTags": ["sour", "sweet"],
+        "spiritTags": ["gin"]
+    }
+}

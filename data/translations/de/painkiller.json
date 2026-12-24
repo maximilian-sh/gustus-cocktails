@@ -1,0 +1,13 @@
+{
+    "id": "painkiller",
+    "name": "Painkiller",
+    "tagline": "Aus einer Strandbar, zu der die Gäste schwimmen mussten",
+    "instructions": "1. Dunklen Rum, Ananassaft, Orangensaft und Kokosnusscreme mit Eis in einen Shaker geben\n2. Gut schütteln\n3. In ein mit Crushed Ice gefülltes Hurricane-Glas abseihen\n4. Etwas Muskatnuss darüberreiben\n5. Mit einem Ananasstück garnieren",
+    "ingredients": {
+        "darkRum": "Dunkler Rum",
+        "pineappleJuice": "Ananassaft",
+        "orangeJuice": "Frischer Orangensaft",
+        "coconutCream": "Kokosnusscreme",
+        "nutmeg": "Muskatnuss"
+    }
+}

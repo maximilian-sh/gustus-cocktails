@@ -1,0 +1,27 @@
+{
+    "id": "mintJulep",
+    "image": "mintJulep.png",
+    "ingredients": [
+        {
+            "name": "bourbonWhiskey",
+            "amount": 60,
+            "unit": "ml"
+        },
+        {
+            "name": "simpleSyrup",
+            "amount": 15,
+            "unit": "ml"
+        },
+        {
+            "name": "mintLeaves",
+            "amount": 8,
+            "unit": "leaves"
+        }
+    ],
+    "glassType": "tumbler",
+    "method": "muddled",
+    "tags": {
+        "flavorTags": ["sweet"],
+        "spiritTags": ["whiskey"]
+    }
+}

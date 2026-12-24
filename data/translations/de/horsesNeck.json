@@ -1,0 +1,12 @@
+{
+    "id": "horsesNeck",
+    "name": "Horse's Neck",
+    "tagline": "Cognac, Ginger Ale und eine sehr lange Zitronenschale",
+    "instructions": "1. Eine lange Spirale Zitronenzeste in ein Highball-Glas hängen und das Glas mit Eis füllen\n2. Cognac hinzufügen\n3. Mit Ginger Ale auffüllen\n4. Sanft umrühren und mit 2 Spritzern Angostura Bitters vollenden",
+    "ingredients": {
+        "cognac": "Cognac",
+        "gingerAle": "Ginger Ale",
+        "angosturaBitters": "Angostura Bitters",
+        "lemonPeel": "Zitronenzeste"
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "id": "blackRussian",
+    "image": "blackRussian.png",
+    "ingredients": [
+        {
+            "name": "vodka",
+            "amount": 50,
+            "unit": "ml"
+        },
+        {
+            "name": "coffeeLiqueur",
+            "amount": 20,
+            "unit": "ml"
+        }
+    ],
+    "glassType": "tumbler",
+    "method": "stirred",
+    "tags": {
+        "flavorTags": ["sweet", "bitter"],
+        "spiritTags": ["vodka"]
+    }
+}

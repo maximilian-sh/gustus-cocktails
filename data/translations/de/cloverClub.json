@@ -1,0 +1,12 @@
+{
+    "id": "cloverClub",
+    "name": "Clover Club",
+    "tagline": "Himbeerrosa, ordentlich sauer, älter als die Prohibition",
+    "instructions": "1. Gin, Zitronensaft, Himbeersirup und Eiweiß in einen Shaker geben\n2. Ohne Eis kräftig schütteln, bis das Eiweiß schäumt\n3. Eis hinzufügen und erneut schütteln, bis der Drink gut gekühlt ist\n4. Doppelt in eine gekühlte Cocktailschale abseihen\n5. Mit frischen Himbeeren garnieren",
+    "ingredients": {
+        "gin": "Gin",
+        "lemonJuice": "Frischer Zitronensaft",
+        "raspberrySyrup": "Himbeersirup",
+        "eggWhite": "Eiweiß"
+    }
+}

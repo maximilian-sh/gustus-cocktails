@@ -1,0 +1,12 @@
+{
+    "id": "irishCoffee",
+    "name": "Irish Coffee",
+    "tagline": "Heißer Kaffee und Whiskey, getrunken durch kalte Sahne",
+    "instructions": "1. Ein hitzefestes Henkelglas mit heißem Wasser vorwärmen und wieder ausleeren\n2. Sahne leicht anschlagen, bis sie dicklich, aber noch flüssig ist\n3. Zuckerwürfel und heißen Kaffee ins Glas geben und rühren, bis der Zucker gelöst ist\n4. Irish Whiskey einrühren\n5. Die Sahne über einen Löffelrücken gießen, sodass sie oben schwimmt",
+    "ingredients": {
+        "irishWhiskey": "Irish Whiskey",
+        "hotCoffee": "Heißer Kaffee",
+        "sugarCubes": "Zuckerwürfel",
+        "cream": "Sahne"
+    }
+}

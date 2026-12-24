@@ -1,0 +1,12 @@
+{
+    "id": "cubaLibre",
+    "name": "Cuba Libre",
+    "tagline": "Rum and cola, and the lime that makes it a drink",
+    "instructions": "1. Fill a highball glass with ice\n2. Add white rum and lime juice\n3. Top with cola\n4. Stir gently and garnish with a lime wedge",
+    "ingredients": {
+        "whiteRum": "White Rum",
+        "limeJuice": "Fresh Lime Juice",
+        "cola": "Cola",
+        "limeWedge": "Lime Wedge"
+    }
+}

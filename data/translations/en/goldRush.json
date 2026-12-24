@@ -1,0 +1,12 @@
+{
+    "id": "goldRush",
+    "name": "Gold Rush",
+    "tagline": "A Whiskey Sour with honey, from New York around 2000",
+    "instructions": "1. Stir honey and lemon juice in a shaker until the honey dissolves\n2. Add bourbon whiskey and ice\n3. Shake well\n4. Strain into a tumbler over a large ice cube\n5. Garnish with a twist of lemon peel",
+    "ingredients": {
+        "bourbonWhiskey": "Bourbon Whiskey",
+        "lemonJuice": "Fresh Lemon Juice",
+        "honey": "Honey",
+        "lemonPeel": "Lemon Peel"
+    }
+}

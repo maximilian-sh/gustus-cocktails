@@ -1,0 +1,11 @@
+{
+    "id": "aviation",
+    "name": "Aviation",
+    "tagline": "Gin, cherry and lemon, from New York around 1916",
+    "instructions": "1. Add gin, maraschino liqueur, and lemon juice to a shaker with ice\n2. Shake well\n3. Double strain into a chilled cocktail coupe\n4. Garnish with a maraschino cherry",
+    "ingredients": {
+        "gin": "Gin",
+        "maraschinoLiqueur": "Maraschino Liqueur",
+        "lemonJuice": "Fresh Lemon Juice"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "id": "french75",
+    "name": "French 75",
+    "tagline": "Gin and lemon under bubbles, named after a field gun",
+    "instructions": "1. Add gin, lemon juice, and simple syrup to a shaker with ice\n2. Shake well\n3. Strain into a chilled cocktail coupe\n4. Top with dry sparkling wine\n5. Garnish with a twist of lemon peel",
+    "ingredients": {
+        "gin": "Gin",
+        "lemonJuice": "Fresh Lemon Juice",
+        "simpleSyrup": "Simple Syrup",
+        "drySparklingWine": "Dry Sparkling Wine",
+        "lemonPeel": "Lemon Peel"
+    }
+}

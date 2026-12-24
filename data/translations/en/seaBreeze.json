@@ -1,0 +1,12 @@
+{
+    "id": "seaBreeze",
+    "name": "Sea Breeze",
+    "tagline": "Cranberry and grapefruit, tart as a day by the water",
+    "instructions": "1. Fill a highball glass with ice\n2. Add vodka and cranberry juice\n3. Top with grapefruit juice\n4. Stir gently and garnish with a lime wedge",
+    "ingredients": {
+        "vodka": "Vodka",
+        "cranberryJuice": "Cranberry Juice",
+        "grapefruitJuice": "Fresh Grapefruit Juice",
+        "limeWedge": "Lime Wedge"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "id": "sidecar",
+    "name": "Sidecar",
+    "tagline": "Cognac and lemon, dry and bright, a century in service",
+    "instructions": "1. Add cognac, triple sec, and lemon juice to a shaker with ice\n2. Shake well\n3. Double strain into a chilled cocktail coupe\n4. Garnish with an orange peel",
+    "ingredients": {
+        "cognac": "Cognac",
+        "tripleSec": "Triple Sec",
+        "lemonJuice": "Fresh Lemon Juice",
+        "orangePeel": "Orange Peel"
+    }
+}

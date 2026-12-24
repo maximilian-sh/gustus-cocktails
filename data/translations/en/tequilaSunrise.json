@@ -1,0 +1,12 @@
+{
+    "id": "tequilaSunrise",
+    "name": "Tequila Sunrise",
+    "tagline": "Orange over red, sweet, and best left unstirred",
+    "instructions": "1. Fill a highball glass with ice\n2. Add tequila and orange juice\n3. Slowly pour in the grenadine and let it sink\n4. Garnish with an orange slice, without stirring",
+    "ingredients": {
+        "tequila": "Tequila",
+        "orangeJuice": "Fresh Orange Juice",
+        "grenadine": "Grenadine",
+        "orangeSlice": "Orange Slice"
+    }
+}

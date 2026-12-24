@@ -1,0 +1,10 @@
+{
+    "id": "blackRussian",
+    "name": "Black Russian",
+    "tagline": "Wodka und Kaffeelikör, aus Brüssel statt aus Moskau",
+    "instructions": "1. Einen Tumbler mit Eis füllen\n2. Wodka hinzufügen\n3. Kaffeelikör hinzufügen\n4. Rühren, bis der Drink gut gekühlt ist",
+    "ingredients": {
+        "vodka": "Wodka",
+        "coffeeLiqueur": "Kaffeelikör"
+    }
+}

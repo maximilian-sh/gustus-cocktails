@@ -1,0 +1,28 @@
+{
+    "id": "dryMartini",
+    "image": "dryMartini.png",
+    "ingredients": [
+        {
+            "name": "gin",
+            "amount": 60,
+            "unit": "ml"
+        },
+        {
+            "name": "dryVermouth",
+            "amount": 10,
+            "unit": "ml"
+        },
+        {
+            "name": "lemonPeel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        }
+    ],
+    "glassType": "martini",
+    "method": "stirred",
+    "tags": {
+        "flavorTags": ["bitter"],
+        "spiritTags": ["gin"]
+    }
+}

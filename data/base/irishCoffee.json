@@ -1,0 +1,32 @@
+{
+    "id": "irishCoffee",
+    "image": "irishCoffee.png",
+    "ingredients": [
+        {
+            "name": "irishWhiskey",
+            "amount": 50,
+            "unit": "ml"
+        },
+        {
+            "name": "hotCoffee",
+            "amount": 120,
+            "unit": "ml"
+        },
+        {
+            "name": "sugarCubes",
+            "amount": 2,
+            "unit": "piece"
+        },
+        {
+            "name": "cream",
+            "amount": 50,
+            "unit": "ml"
+        }
+    ],
+    "glassType": "mug",
+    "method": "built",
+    "tags": {
+        "flavorTags": ["sweet", "bitter"],
+        "spiritTags": ["whiskey"]
+    }
+}

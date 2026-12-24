@@ -1,0 +1,11 @@
+{
+    "id": "mintJulep",
+    "name": "Mint Julep",
+    "tagline": "Bourbon, Minze, viel Eis. Kentucky am Derby-Tag",
+    "instructions": "1. Minzblätter mit Zuckersirup in einem Tumbler sanft andrücken\n2. Bourbon Whiskey hinzufügen und das Glas mit Crushed Ice füllen\n3. Rühren, bis das Glas beschlagen und kalt ist\n4. Mit Crushed Ice auffüllen\n5. Mit einem großen Minzzweig garnieren",
+    "ingredients": {
+        "bourbonWhiskey": "Bourbon Whiskey",
+        "simpleSyrup": "Zuckersirup",
+        "mintLeaves": "Frische Minzblätter"
+    }
+}
