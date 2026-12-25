@@ -1,3 +1,14 @@
 {
-    "stories": ["summerCocktails", "mocktailIdeas"]
+    "stories": [
+        "summerCocktails",
+        "mocktailIdeas",
+        "shakenOrStirred",
+        "negroniFamily",
+        "sourFormula",
+        "firstBottles",
+        "eggWhite",
+        "vermouthFridge",
+        "garnish",
+        "highball"
+    ]
 }

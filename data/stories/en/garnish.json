@@ -1,0 +1,12 @@
+{
+    "title": "A Garnish Has a Job",
+    "content": "Most of what you taste, you smell. That is the difference between a garnish that works and one that only sits there: the first puts an aroma exactly where your nose arrives.\n\nCitrus peel is the clearest case. Cut a strip of orange peel the size of your thumb, with as little white as possible. Hold it over the finished Old Fashioned, skin side down, and pinch. A fine spray of oil lands on the surface, and you can see it. Run the peel once around the rim and drop it in. A Dry Martini gets the same from lemon, and is not the same drink without it.\n\nMint works the same way. On a Mint Julep the sprig stands right beside where you drink, so every sip comes with a breath of it. Slap the sprig once against the back of your hand first. That wakes it up.\n\nThe salt on a Margarita has a job too: it softens bitterness and makes the lime taste brighter. Salt only half the rim, and every sip is a choice.\n\nWhat does nothing can go. A drink with one thing on it that smells right looks better than one wearing a fruit salad.",
+    "author": "Maximilian Kallina",
+    "date": "2026-12-23",
+    "linkedDrinks": [
+        "oldFashioned",
+        "dryMartini",
+        "mintJulep",
+        "margarita"
+    ]
+}

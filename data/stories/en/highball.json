@@ -1,0 +1,12 @@
+{
+    "title": "The Highball",
+    "content": "A highball is a spirit, a fizzy mixer and ice in a tall glass. No drink is easier, and for that reason it is often made carelessly.\n\nCold comes first. Fill the glass to the top with ice, and if there is room, keep the mixer and even the glass in the fridge. Warm tonic over three cubes is flat and watery before you sit down.\n\nThen the order. Spirit first, mixer second, poured slowly down the inside of the glass so the bubbles survive. One part spirit to two or three parts mixer is the range. A Gin & Tonic sits at one to three. Stir once, gently, from the bottom up. That is all it needs, and every extra turn costs fizz.\n\nThe mixer is most of the drink, so it deserves the same care as the bottle. A Dark 'n' Stormy needs a ginger beer that bites. A Paloma wants a grapefruit soda that is more bitter than sweet, and a squeeze of lime. Open a fresh small bottle every time. Yesterday's is finished.\n\nFor something less expected, try a Horse's Neck: cognac, ginger ale, and a long curl of lemon peel hung in the glass.",
+    "author": "Maximilian Kallina",
+    "date": "2026-12-24",
+    "linkedDrinks": [
+        "ginTonic",
+        "paloma",
+        "darkNStormy",
+        "horsesNeck"
+    ]
+}

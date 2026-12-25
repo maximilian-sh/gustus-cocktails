@@ -106,6 +106,26 @@ The file has two maps. An ID belongs in one of them, never both.
 
 Here `name` is how it reads in a recipe, next to an amount.
 
+## Stories: `data/stories/<lang>/<id>.json`
+
+A story is a short article that links a few drinks. Its ID is listed in `data/stories/index.json`, and there is one file per language with the same name.
+
+```json
+{
+    "title": "The Highball",
+    "content": "First paragraph.\n\nSecond paragraph.",
+    "author": "Maximilian Kallina",
+    "date": "2026-12-24",
+    "linkedDrinks": ["ginTonic", "paloma"]
+}
+```
+
+- `content` is plain text. Paragraphs are separated by an empty line (`\n\n`).
+- `linkedDrinks`, `author`, `date` and `image` must be the same in both languages. Every linked drink must exist.
+- `image` is optional: the file name of a photograph in `data/stories/images/` (JPEG or PNG, landscape, at least 1600 pixels wide). Without it the app heads the story with the pictures of its linked drinks, the first one in front, so put the drink the story is most about first. A story without an image needs at least one linked drink.
+
+Older versions of the app read these files directly. Adding fields is safe. Do not rename or remove existing fields or story IDs.
+
 ## Adding a cocktail
 
 1. Pick an ID in camelCase, such as `moscowMule`. Use it for every file name.

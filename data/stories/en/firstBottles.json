@@ -1,0 +1,12 @@
+{
+    "title": "The First Five Bottles",
+    "content": "A home bar does not start with twenty bottles. It starts with five and a small bottle of bitters, bought in an order that gives you new drinks every time.\n\nGin first. With lemons, limes, tonic and soda from the supermarket it already makes a Gin & Tonic, a Gin Sour, a Gimlet and a Tom Collins. Then Campari and sweet vermouth, best bought together: with the gin they make a Negroni, with soda an Americano.\n\nBourbon is fourth. It gives you the Whiskey Sour and, with the two bottles from before, the Boulevardier. Add Angostura bitters, which last for years, and the Old Fashioned and the Manhattan are open as well. The Manhattan asks for rye by the book and takes bourbon without complaint. Fifth, a white rum, for the Daiquiri. A bunch of mint and a can of cola turn it into a Mojito and a Cuba Libre.\n\nThat is thirteen drinks before you have bought anything unusual. Spend the money on the gin and the bourbon, where you taste the difference. And the vermouth goes in the fridge.",
+    "author": "Maximilian Kallina",
+    "date": "2026-12-20",
+    "linkedDrinks": [
+        "ginTonic",
+        "negroni",
+        "oldFashioned",
+        "daiquiri"
+    ]
+}

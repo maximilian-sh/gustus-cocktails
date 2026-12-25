@@ -1,0 +1,12 @@
+{
+    "title": "Der Highball",
+    "content": "Ein Highball ist eine Spirituose, ein Filler mit Kohlensäure und Eis in einem hohen Glas. Es gibt keinen einfacheren Drink, und genau deshalb wird er oft lieblos gemacht.\n\nZuerst die Kälte. Füll das Glas bis oben mit Eis, und wenn Platz ist, stell den Filler und sogar das Glas vorher in den Kühlschrank. Warmes Tonic auf drei Würfeln ist schal und wässrig, bevor du sitzt.\n\nDann die Reihenfolge. Erst die Spirituose, dann der Filler, langsam an der Glaswand entlang, damit die Kohlensäure bleibt. Ein Teil Spirituose auf zwei bis drei Teile Filler ist der Rahmen. Der Gin Tonic liegt bei eins zu drei. Rühr einmal sanft von unten nach oben. Mehr braucht es nicht, jede weitere Runde kostet Kohlensäure.\n\nDer Filler ist der größte Teil des Drinks und verdient dieselbe Sorgfalt wie die Flasche. Ein Dark 'n' Stormy braucht ein Ginger Beer, das beißt. Eine Paloma will eine Grapefruit-Limonade, die eher herb als süß ist, und einen Spritzer Limette. Mach jedes Mal eine frische kleine Flasche auf. Die von gestern ist durch.\n\nUnd für etwas weniger Erwartbares: der Horse's Neck. Cognac, Ginger Ale und eine lange Spirale Zitronenschale im Glas.",
+    "author": "Maximilian Kallina",
+    "date": "2026-12-24",
+    "linkedDrinks": [
+        "ginTonic",
+        "paloma",
+        "darkNStormy",
+        "horsesNeck"
+    ]
+}

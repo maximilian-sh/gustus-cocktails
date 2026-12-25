@@ -1,0 +1,12 @@
+{
+    "title": "Garnitur mit Aufgabe",
+    "content": "Das meiste von dem, was du schmeckst, riechst du. Das unterscheidet eine Garnitur, die arbeitet, von einer, die nur herumsitzt: Die eine bringt einen Duft genau dorthin, wo deine Nase ankommt.\n\nAm deutlichsten ist das bei Zitrusschale. Schneid ein daumengroßes Stück Orangenschale ab, mit möglichst wenig Weißem. Halt es mit der Außenseite nach unten über den fertigen Old Fashioned und knick es. Ein feiner Ölnebel legt sich auf die Oberfläche, du kannst ihn sehen. Fahr mit der Schale einmal um den Glasrand und gib sie dazu. Ein Dry Martini bekommt dasselbe mit Zitrone und ist ohne nicht derselbe Drink.\n\nMinze funktioniert genauso. Beim Mint Julep steht der Zweig direkt neben der Stelle, an der du trinkst, und jeder Schluck kommt mit einem Hauch davon. Schlag den Zweig vorher einmal auf den Handrücken, das weckt ihn auf.\n\nAuch das Salz an der Margarita hat eine Aufgabe: Es dämpft Bitteres und lässt die Limette heller schmecken. Salz nur den halben Rand, dann hast du bei jedem Schluck die Wahl.\n\nWas nichts tut, kann weg. Ein Drink mit einer Sache, die richtig riecht, sieht besser aus als einer mit Obstsalat am Rand.",
+    "author": "Maximilian Kallina",
+    "date": "2026-12-23",
+    "linkedDrinks": [
+        "oldFashioned",
+        "dryMartini",
+        "mintJulep",
+        "margarita"
+    ]
+}

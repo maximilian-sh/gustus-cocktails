@@ -179,9 +179,21 @@ function loadStories(cocktailIds) {
             else tr[lang] = readJson(file);
         }
         if (!tr.en || !tr.de) continue;
-        for (const drink of tr.en.linkedDrinks || []) {
+        for (const lang of LANGS) {
+            for (const field of ["title", "content"]) {
+                if (typeof tr[lang][field] !== "string" || !tr[lang][field].trim()) fail(`${where}: no ${field} in ${lang}`);
+            }
+        }
+        const drinks = tr.en.linkedDrinks || [];
+        for (const drink of drinks) {
             if (!cocktailIds.has(drink)) fail(`${where}: linked drink "${drink}" does not exist`);
         }
+        // Image, author, date and linked drinks are read from the English file, so the German one must agree.
+        for (const field of ["image", "author", "date", "linkedDrinks"]) {
+            if (JSON.stringify(tr.en[field] ?? null) !== JSON.stringify(tr.de[field] ?? null)) fail(`${where}: "${field}" differs between en and de`);
+        }
+        // A story without a photograph is headed by the pictures of its drinks, so it needs at least one.
+        if (!tr.en.image && !drinks.length) fail(`${where}: has no image, so it needs at least one linked drink`);
         stories.push({
             id,
             title: { en: tr.en.title, de: tr.de.title },

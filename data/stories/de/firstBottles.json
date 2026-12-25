@@ -1,0 +1,12 @@
+{
+    "title": "Die ersten fünf Flaschen",
+    "content": "Eine Hausbar beginnt nicht mit zwanzig Flaschen. Sie beginnt mit fünf und einem Fläschchen Bitters, in einer Reihenfolge gekauft, bei der jede Flasche neue Drinks mitbringt.\n\nZuerst Gin. Mit Zitronen, Limetten, Tonic und Soda aus dem Supermarkt macht er schon Gin Tonic, Gin Sour, Gimlet und Tom Collins. Danach Campari und süßer Wermut, am besten gleich zusammen: Mit dem Gin werden sie zum Negroni, mit Soda zum Americano.\n\nDie vierte Flasche ist Bourbon. Er bringt den Whiskey Sour und, mit den beiden von vorhin, den Boulevardier. Dazu Angostura Bitters, die Jahre halten, und Old Fashioned und Manhattan gehen auch. Der Manhattan will laut Rezept Rye und nimmt Bourbon ohne Murren. Als Fünftes ein weißer Rum für den Daiquiri. Ein Bund Minze und eine Dose Cola machen daraus Mojito und Cuba Libre.\n\nDas sind dreizehn Drinks, bevor du irgendetwas Ausgefallenes gekauft hast. Gib das Geld bei Gin und Bourbon aus, dort schmeckst du den Unterschied. Und der Wermut gehört in den Kühlschrank.",
+    "author": "Maximilian Kallina",
+    "date": "2026-12-20",
+    "linkedDrinks": [
+        "ginTonic",
+        "negroni",
+        "oldFashioned",
+        "daiquiri"
+    ]
+}

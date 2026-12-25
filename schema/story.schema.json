@@ -1,7 +1,7 @@
 {
     "$schema": "http://json-schema.org/draft-07/schema#",
     "type": "object",
-    "required": ["title", "content", "image", "author", "date", "linkedDrinks"],
+    "required": ["title", "content", "author", "date", "linkedDrinks"],
     "properties": {
         "title": {
             "type": "string",
@@ -13,7 +13,7 @@
         },
         "image": {
             "type": "string",
-            "description": "The filename of the story's image"
+            "description": "Optional. The filename of a photograph in data/stories/images. Leave it out and the app sets the linked drinks' own pictures as the header"
         },
         "author": {
             "type": "string",
@@ -29,7 +29,8 @@
             "items": {
                 "type": "string"
             },
-            "description": "IDs of cocktails referenced in the story"
+            "minItems": 1,
+            "description": "IDs of cocktails referenced in the story, the same list in every language. The first one leads the header when the story has no image"
         }
     }
 }

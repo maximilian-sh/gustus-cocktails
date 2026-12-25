@@ -1,0 +1,12 @@
+{
+    "title": "Die Familie Negroni",
+    "content": "Campari und süßer Wermut zu gleichen Teilen sind der Anfang einer ganzen Familie. Was als Drittes dazukommt, entscheidet, welchen Drink du machst.\n\nFüllst du die beiden mit Soda auf, hast du einen Americano: leicht, bitter, lang, genau richtig, wenn es bis zum Essen noch eine Stunde dauert. Kommt statt Soda Gin ins Glas, ist es ein Negroni, alle drei zu gleichen Teilen, gerührt auf Eis in dem Glas, aus dem du trinkst. Ein Graf in Florenz soll genau diesen Tausch bestellt haben. Die Belege sind dünner als die Geschichte, und der Drink braucht sie nicht.\n\nBourbon statt Gin ergibt den Boulevardier, runder und wärmer. Er bekommt etwas mehr Whiskey als die anderen beiden, damit der Bourbon sich behauptet. Noch einen Schritt weiter, mit Rye und trockenem Wermut, landest du beim Old Pal, dem trockensten von allen. Und Prosecco statt Gin macht den Sbagliato. Das heißt „falsch“ und schmeckt überhaupt nicht so.\n\nZwei Flaschen und das, was sonst im Haus ist, reichen also für heute Abend. Zum Schluss gehört Orange dazu: eine Scheibe in die langen Drinks, ein Stück Schale in die starken. Nur der Old Pal nimmt Zitrone.",
+    "author": "Maximilian Kallina",
+    "date": "2026-12-18",
+    "linkedDrinks": [
+        "negroni",
+        "americano",
+        "boulevardier",
+        "negroniSbagliato"
+    ]
+}
