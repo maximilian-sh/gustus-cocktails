@@ -21,6 +21,12 @@
             "name": "ice",
             "amount": 6,
             "unit": "whole"
+        },
+        {
+            "name": "pineappleWedge",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "hurricane",

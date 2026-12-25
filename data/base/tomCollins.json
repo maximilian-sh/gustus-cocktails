@@ -21,6 +21,12 @@
             "name": "clubSoda",
             "amount": 90,
             "unit": "ml"
+        },
+        {
+            "name": "lemonWheel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "highball",

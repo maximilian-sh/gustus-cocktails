@@ -2,11 +2,12 @@
     "id": "whiskeySour",
     "name": "Whiskey Sour",
     "tagline": "Bourbon and lemon, with just enough sugar to keep the peace",
-    "instructions": "1. Add bourbon whiskey, lemon juice, and simple syrup to a shaker with ice\n2. Shake well\n3. Strain into a tumbler filled with ice\n4. Finish with 2 dashes of Angostura bitters and a lemon wheel",
+    "instructions": "1. Add bourbon whiskey, lemon juice, and simple syrup to a shaker with ice\n2. Shake well\n3. Strain into a tumbler filled with ice\n4. Finish with Angostura bitters and a lemon wheel",
     "ingredients": {
         "bourbonWhiskey": "Bourbon Whiskey",
         "lemonJuice": "Fresh Lemon Juice",
         "simpleSyrup": "Simple Syrup",
-        "angosturaBitters": "Angostura Bitters"
+        "angosturaBitters": "Angostura Bitters",
+        "lemonWheel": "Lemon wheel"
     }
 }

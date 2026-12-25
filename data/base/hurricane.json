@@ -31,6 +31,12 @@
             "name": "grenadine",
             "amount": 7.5,
             "unit": "ml"
+        },
+        {
+            "name": "orangeSlice",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "hurricane",

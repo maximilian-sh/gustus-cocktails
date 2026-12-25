@@ -2,11 +2,12 @@
     "id": "whiskeySour",
     "name": "Whiskey Sour",
     "tagline": "Bourbon trifft Zitrone, der Zucker vermittelt",
-    "instructions": "1. Bourbon Whiskey, Zitronensaft und Zuckersirup mit Eis in einen Shaker geben\n2. Gut schütteln\n3. In einen mit Eis gefüllten Tumbler abseihen\n4. Mit 2 Spritzern Angostura Bitters und einer Zitronenscheibe vollenden",
+    "instructions": "1. Bourbon Whiskey, Zitronensaft und Zuckersirup mit Eis in einen Shaker geben\n2. Gut schütteln\n3. In einen mit Eis gefüllten Tumbler abseihen\n4. Mit Angostura Bitters und einer Zitronenscheibe vollenden",
     "ingredients": {
         "bourbonWhiskey": "Bourbon Whiskey",
         "lemonJuice": "Frischer Zitronensaft",
         "simpleSyrup": "Zuckersirup",
-        "angosturaBitters": "Angostura Bitters"
+        "angosturaBitters": "Angostura Bitters",
+        "lemonWheel": "Zitronenscheibe"
     }
 }

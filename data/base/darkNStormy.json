@@ -16,6 +16,12 @@
             "name": "limeJuice",
             "amount": 15,
             "unit": "ml"
+        },
+        {
+            "name": "limeWedge",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "highball",

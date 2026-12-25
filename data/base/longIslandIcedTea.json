@@ -41,6 +41,12 @@
             "name": "cola",
             "amount": 30,
             "unit": "ml"
+        },
+        {
+            "name": "lemonWedge",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "highball",

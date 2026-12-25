@@ -16,6 +16,12 @@
             "name": "mintLeaves",
             "amount": 8,
             "unit": "leaves"
+        },
+        {
+            "name": "mintSprig",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "tumbler",

@@ -26,6 +26,18 @@
             "name": "clubSoda",
             "amount": 60,
             "unit": "ml"
+        },
+        {
+            "name": "mintSprig",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
+        },
+        {
+            "name": "limeWheel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "highball",

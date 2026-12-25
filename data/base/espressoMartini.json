@@ -21,6 +21,12 @@
             "name": "simpleSyrup",
             "amount": 7.5,
             "unit": "ml"
+        },
+        {
+            "name": "coffeeBeans",
+            "amount": 3,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "martini",

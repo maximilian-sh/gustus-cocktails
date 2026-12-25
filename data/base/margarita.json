@@ -22,6 +22,12 @@
             "amount": 1,
             "unit": "pinch",
             "optional": true
+        },
+        {
+            "name": "limeWheel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "martini",

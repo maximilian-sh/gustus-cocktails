@@ -22,6 +22,12 @@
             "amount": 1,
             "unit": "whole",
             "optional": true
+        },
+        {
+            "name": "lemonPeel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "cocktailCoupe",

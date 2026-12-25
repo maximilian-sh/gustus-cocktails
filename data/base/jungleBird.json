@@ -26,6 +26,12 @@
             "name": "simpleSyrup",
             "amount": 15,
             "unit": "ml"
+        },
+        {
+            "name": "pineappleWedge",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "tumbler",

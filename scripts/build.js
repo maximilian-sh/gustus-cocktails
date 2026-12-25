@@ -154,6 +154,8 @@ function estimateAbv(base, registry) {
     let volume = 0;
     let alcohol = 0;
     for (const ing of base.ingredients || []) {
+        // A garnish sits on the drink, it does not dilute it.
+        if (ing.optional && (ing.unit === "piece" || ing.unit === "whole")) continue;
         const itemId = registry.items[ing.name] ? ing.name : registry.ingredients[ing.name]?.item;
         // Fruit counted in pieces still gives juice: a muddled lime wedge is not nothing.
         const perPiece = ing.unit === "piece" || ing.unit === "whole" ? registry.items[itemId]?.pieceMl || 0 : 0;

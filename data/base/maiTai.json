@@ -26,6 +26,12 @@
             "name": "limeJuice",
             "amount": 22.5,
             "unit": "ml"
+        },
+        {
+            "name": "limeWheel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "tumbler",

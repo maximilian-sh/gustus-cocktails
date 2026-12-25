@@ -21,6 +21,12 @@
             "name": "limeJuice",
             "amount": 15,
             "unit": "ml"
+        },
+        {
+            "name": "limeWheel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "cocktailCoupe",

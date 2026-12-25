@@ -16,6 +16,12 @@
             "name": "lemonJuice",
             "amount": 15,
             "unit": "ml"
+        },
+        {
+            "name": "maraschinoCherry",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "cocktailCoupe",

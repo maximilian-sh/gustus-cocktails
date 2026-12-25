@@ -16,6 +16,12 @@
             "name": "sweetVermouth",
             "amount": 30,
             "unit": "ml"
+        },
+        {
+            "name": "orangePeel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "tumbler",

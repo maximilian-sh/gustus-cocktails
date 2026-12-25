@@ -16,6 +16,12 @@
             "name": "sugarCubes",
             "amount": 2,
             "unit": "piece"
+        },
+        {
+            "name": "limeWheel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "tumbler",

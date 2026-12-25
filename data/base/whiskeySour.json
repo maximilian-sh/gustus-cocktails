@@ -22,6 +22,12 @@
             "amount": 2,
             "unit": "dash",
             "optional": true
+        },
+        {
+            "name": "lemonWheel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "tumbler",

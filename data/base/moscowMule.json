@@ -16,6 +16,12 @@
             "name": "gingerBeer",
             "amount": 120,
             "unit": "ml"
+        },
+        {
+            "name": "limeWheel",
+            "amount": 1,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "mug",

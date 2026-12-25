@@ -21,6 +21,12 @@
             "name": "eggWhite",
             "amount": 1,
             "unit": "whole"
+        },
+        {
+            "name": "raspberries",
+            "amount": 3,
+            "unit": "piece",
+            "optional": true
         }
     ],
     "glassType": "cocktailCoupe",
